@@ -9,8 +9,8 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { LockKeyhole, Radar, ShieldAlert, Sparkles } from "lucide-react";
 
-export function AdminGate() {
-  const [pin, setPin] = useState("");
+export function AdminGate({ configured = true }: { configured?: boolean }) {
+  const [password, setPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const router = useRouter();
 
@@ -22,19 +22,19 @@ export function AdminGate() {
       const response = await fetch("/api/admin/auth", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ pin }),
+        body: JSON.stringify({ password }),
       });
 
       const payload = (await response.json().catch(() => ({}))) as { message?: string };
       if (!response.ok) {
-        throw new Error(payload.message || "Invalid PIN.");
+        throw new Error(payload.message || "Wrong password.");
       }
 
       toast.success("Radar Control unlocked");
       router.refresh();
     } catch (error) {
       toast.error("Access denied", {
-        description: error instanceof Error ? error.message : "Check the ADMIN_PIN value.",
+        description: error instanceof Error ? error.message : "Try again.",
       });
     } finally {
       setLoading(false);
@@ -50,22 +50,26 @@ export function AdminGate() {
             Hidden route
           </Badge>
           <CardTitle className="text-3xl">Radar Control</CardTitle>
-          <CardDescription>Enter the admin PIN from .env.local to unlock the control surface.</CardDescription>
+          <CardDescription>
+            {configured
+              ? "Enter the admin password. It is set only in the hosting settings (ADMIN_PASSWORD)."
+              : "Admin is switched off. Set ADMIN_PASSWORD (16+ characters) in the hosting settings and redeploy."}
+          </CardDescription>
         </CardHeader>
         <CardContent className="space-y-5 p-6">
           <form className="space-y-4" onSubmit={submit}>
             <div className="relative">
               <LockKeyhole className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-500" />
               <Input
-                value={pin}
-                onChange={(event) => setPin(event.target.value)}
+                value={password}
+                onChange={(event) => setPassword(event.target.value)}
                 type="password"
-                placeholder="ADMIN_PIN"
+                placeholder="Admin password"
                 className="pl-11"
                 autoComplete="current-password"
               />
             </div>
-            <Button type="submit" variant="neon" className="w-full gap-2" disabled={loading}>
+            <Button type="submit" variant="neon" className="w-full gap-2" disabled={loading || !configured}>
               <ShieldAlert className="h-4 w-4" />
               {loading ? "Unlocking..." : "Unlock control plane"}
             </Button>

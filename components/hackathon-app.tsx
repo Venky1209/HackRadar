@@ -43,6 +43,7 @@ export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
 
     setScanStage(0);
     setScreen("scanning");
+    if (!isRefresh) window.history.pushState({ hr: "dashboard" }, "", window.location.href);
 
     intervalRef.current = setInterval(() => {
       setScanStage((current) => (current + 1) % scanMessages.length);
@@ -85,7 +86,32 @@ export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
     setGoal(goal);
     setHasScanned(true);
     setScreen("dashboard");
+    const url = new URL(window.location.href);
+    url.searchParams.set("q", goal);
+    window.history.pushState({ hr: "dashboard" }, "", url.toString());
   };
+
+  const goHome = () => {
+    setGoal("");
+    setScreen("landing");
+    window.history.pushState({ hr: "landing" }, "", window.location.pathname);
+  };
+
+  // Browser Back/Forward moves between the landing and the results.
+  useEffect(() => {
+    const onPop = (event: PopStateEvent) => {
+      const q = new URLSearchParams(window.location.search).get("q") ?? "";
+      if (event.state?.hr === "dashboard" || q) {
+        setGoal(q);
+        setScreen("dashboard");
+      } else {
+        setGoal("");
+        setScreen("landing");
+      }
+    };
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, [setGoal]);
 
   useEffect(() => {
     return () => {
@@ -122,7 +148,7 @@ export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
   return (
     <div className={screen === "landing" || screen === "scanning" ? "relative min-h-[100svh] overflow-hidden" : "relative min-h-[100svh] overflow-x-hidden"}>
       <AnimatePresence mode="wait">
-        {screen === "landing" ? <RadarLanding key="landing" onScan={() => beginScan(false)} onGoal={openWithGoal} eventCount={initialHackathons.length} /> : null}
+        {screen === "landing" ? <RadarLanding key="landing" onScan={() => beginScan(false)} onGoal={openWithGoal} hackathons={initialHackathons} /> : null}
       </AnimatePresence>
 
       {screen !== "landing" ? (
@@ -132,7 +158,7 @@ export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
           transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
           className={screen === "scanning" ? "pointer-events-none select-none" : ""}
         >
-          <DashboardShell hackathons={initialHackathons} onRefreshScan={() => beginScan(true)} refreshAt={refreshAt} />
+          <DashboardShell hackathons={initialHackathons} onRefreshScan={() => beginScan(true)} onHome={goHome} refreshAt={refreshAt} />
         </motion.div>
       ) : null}
 

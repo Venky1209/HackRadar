@@ -1,11 +1,11 @@
 import { randomUUID } from "node:crypto";
 import { NextResponse } from "next/server";
 import { createHackathonDirect, getAllHackathons } from "@/lib/data";
-import { hasAdminSessionCookie } from "@/lib/admin";
+import { isAdminRequest } from "@/lib/admin";
 import type { HackathonRow } from "@/lib/types";
 
 export async function GET(request: Request) {
-  if (!hasAdminSessionCookie(request.headers.get("cookie"))) {
+  if (!isAdminRequest(request)) {
     return NextResponse.json({ message: "Unauthorized." }, { status: 401 });
   }
 
@@ -14,7 +14,7 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
-  if (!hasAdminSessionCookie(request.headers.get("cookie"))) {
+  if (!isAdminRequest(request)) {
     return NextResponse.json({ message: "Unauthorized." }, { status: 401 });
   }
 

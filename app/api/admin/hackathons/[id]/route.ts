@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { hasAdminSessionCookie } from "@/lib/admin";
+import { isAdminRequest } from "@/lib/admin";
 import { deleteHackathon, markHackathonExpired, updateHackathon } from "@/lib/data";
 
 interface RouteContext {
@@ -7,7 +7,7 @@ interface RouteContext {
 }
 
 export async function PATCH(request: Request, { params }: RouteContext) {
-  if (!hasAdminSessionCookie(request.headers.get("cookie"))) {
+  if (!isAdminRequest(request)) {
     return NextResponse.json({ message: "Unauthorized." }, { status: 401 });
   }
 
@@ -24,7 +24,7 @@ export async function PATCH(request: Request, { params }: RouteContext) {
 }
 
 export async function DELETE(_request: Request, { params }: RouteContext) {
-  if (!hasAdminSessionCookie(_request.headers.get("cookie"))) {
+  if (!isAdminRequest(_request)) {
     return NextResponse.json({ message: "Unauthorized." }, { status: 401 });
   }
 

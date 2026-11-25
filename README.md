@@ -194,7 +194,7 @@ cp .env.example .env.local
 ```env
 SUPABASE_URL=your_supabase_project_url
 SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
-ADMIN_PIN=your_chosen_pin
+ADMIN_PASSWORD=a-long-passphrase-16-plus-characters
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ```
 
@@ -223,7 +223,7 @@ Import the repo at [vercel.com/new](https://vercel.com/new), add your environmen
 |---|---|
 | `SUPABASE_URL` | Supabase project URL |
 | `SUPABASE_SERVICE_ROLE_KEY` | Server-side service role key |
-| `ADMIN_PIN` | Internal moderation access |
+| `ADMIN_PASSWORD` | Internal moderation access |
 | `NEXT_PUBLIC_SITE_URL` | Canonical URL for metadata |
 
 ---

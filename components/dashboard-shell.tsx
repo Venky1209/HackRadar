@@ -104,10 +104,11 @@ function clamp(value: number, min: number, max: number): number {
 interface DashboardShellProps {
   hackathons: HackathonRow[];
   onRefreshScan: () => void;
+  onHome: () => void;
   refreshAt: Date | null;
 }
 
-export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: DashboardShellProps) {
+export function DashboardShell({ hackathons, onRefreshScan, onHome, refreshAt }: DashboardShellProps) {
   const scrollContainerRef = useRef<HTMLDivElement>(null);
   const contentRef = useRef<HTMLDivElement>(null);
   const filters = useHackathonStore((state) => state.filters);
@@ -141,7 +142,7 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
     const url = new URL(window.location.href);
     if (deferredGoal.trim()) url.searchParams.set("q", deferredGoal.trim());
     else url.searchParams.delete("q");
-    window.history.replaceState(null, "", url.toString());
+    window.history.replaceState(window.history.state, "", url.toString());
   }, [deferredGoal]);
 
   const baseHackathons = filterHackathons(hackathons, {
@@ -170,6 +171,29 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
         style={{ scrollbarGutter: "stable" }}
       >
         <div ref={contentRef} className="mx-auto max-w-7xl px-3 pb-24 pt-4 pr-6 sm:px-6 sm:pr-6 sm:pt-6 lg:px-8 max-md:px-2.5 max-md:pr-12">
+      <nav className="mb-3 flex items-center justify-between gap-3">
+        <button
+          type="button"
+          onClick={onHome}
+          className="inline-flex items-center gap-2 rounded-full px-2 py-1.5 text-sm text-zinc-300 transition hover:bg-white/5 hover:text-white"
+        >
+          <ChevronLeft className="h-4 w-4" />
+          <Image src="/icon.png" alt="" width={18} height={18} className="h-[18px] w-[18px]" aria-hidden="true" />
+          <span className="font-semibold">HackRadar</span>
+          <span className="sr-only">home</span>
+        </button>
+        {goal.trim() ? (
+          <button
+            type="button"
+            onClick={() => setGoal("")}
+            className="inline-flex items-center gap-1.5 rounded-full border border-white/10 px-3 py-1.5 text-xs text-zinc-300 transition hover:border-white/25 hover:text-white"
+          >
+            <X className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Clear search,</span> Show all {hackathons.length}
+          </button>
+        ) : null}
+      </nav>
+
       <header className="mb-6">
         <Card className="relative overflow-hidden border-white/5 bg-[#1A1A1F]">
           <div className="absolute right-4 top-4 z-10 sm:right-6 sm:top-6">

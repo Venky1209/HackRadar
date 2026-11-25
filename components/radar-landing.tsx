@@ -2,104 +2,144 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Github, Handshake, Star } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
+import { ArrowRight, ArrowUpRight, Clock, Github, Star } from "lucide-react";
 import { GoalBox } from "@/components/goal-box";
+import { closesAt, daysLeft } from "@/lib/goal";
+import type { HackathonRow } from "@/lib/types";
 
 const repoUrl = "https://github.com/Venky1209/HackRadar";
 const profileUrl = "https://github.com/Venky1209";
+const SOURCES = ["Devpost", "Devfolio", "Unstop", "MLH", "Luma"];
 
 interface RadarLandingProps {
   onScan: () => void;
   onGoal: (goal: string) => void;
-  eventCount: number;
+  hackathons: HackathonRow[];
 }
 
-export function RadarLanding({ onScan, onGoal, eventCount }: RadarLandingProps) {
+function closesText(h: HackathonRow) {
+  const hours = Math.max(0, Math.round((closesAt(h) - Date.now()) / 3_600_000));
+  if (hours < 24) return `${hours}h left`;
+  const days = daysLeft(h);
+  return `${days} day${days === 1 ? "" : "s"} left`;
+}
+
+export function RadarLanding({ onScan, onGoal, hackathons }: RadarLandingProps) {
+  const now = Date.now();
+  const closingSoon = hackathons
+    .filter((h) => closesAt(h) > now && closesAt(h) - now < 3 * 86_400_000)
+    .sort((a, b) => (b.prize_usd ?? 0) - (a.prize_usd ?? 0) || closesAt(a) - closesAt(b))
+    .slice(0, 6);
+
   return (
-    <div className="relative flex h-[100svh] items-center justify-center overflow-hidden px-3 py-4 sm:px-4 sm:py-6">
-      <div className="absolute inset-0 opacity-20" />
-      <motion.div
-        initial={{ opacity: 0, y: 18, scale: 0.98 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        exit={{ opacity: 0, y: -10, scale: 0.98 }}
-        transition={{ duration: 0.7, ease: "easeOut" }}
-        className="relative z-10 w-full max-w-4xl"
-      >
-        <div className="mx-auto w-full rounded-[1.5rem] border border-white/5 bg-[#1A1A1F] px-4 py-8 shadow-sm sm:rounded-[2rem] sm:px-10 sm:py-12 lg:px-16 lg:py-16">
-          <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
-            <Badge variant="muted" className="mb-4 gap-2 border-white/10 bg-[#24242B] px-3 py-2 text-zinc-200 sm:mb-6 sm:px-4">
-              <Image src="/icon.png" alt="" width={14} height={14} className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              {eventCount} open hackathons, refreshed daily
-            </Badge>
+    <motion.div
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      transition={{ duration: 0.3 }}
+      className="h-[100svh] overflow-y-auto overflow-x-hidden"
+    >
+      <div className="mx-auto flex min-h-full max-w-5xl flex-col px-4 sm:px-6">
+        <nav className="flex items-center justify-between py-5">
+          <button type="button" onClick={onScan} className="flex items-center gap-2 text-white">
+            <Image src="/icon.png" alt="" width={24} height={24} className="h-6 w-6" aria-hidden="true" />
+            <span className="text-lg font-bold tracking-tight">HackRadar</span>
+          </button>
+          <a
+            href={repoUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-white/10 px-3 py-1.5 text-xs text-zinc-300 transition hover:border-white/25 hover:text-white"
+          >
+            <Github className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Star on GitHub</span>
+          </a>
+        </nav>
 
-            <div className="relative mb-6 sm:mb-8">
-              <motion.h1
-                initial={{ opacity: 0, scale: 0.9 }}
-                animate={{ opacity: 1, scale: 1 }}
-                transition={{ delay: 0.2, duration: 0.8, ease: "easeOut" }}
-                className="relative text-4xl font-black tracking-tight text-white sm:text-7xl lg:text-8xl"
-              >
-                HackRadar
-              </motion.h1>
-            </div>
+        <section className="pt-10 text-center sm:pt-16">
+          <p className="inline-flex items-center gap-2 rounded-full bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden="true" />
+            {hackathons.length} open right now, updated every morning
+          </p>
+          <h1 className="mx-auto mt-5 max-w-3xl text-balance text-4xl font-bold leading-[1.05] tracking-tight text-white sm:text-6xl">
+            Find your next hackathon before it closes.
+          </h1>
+          <p className="mx-auto mt-4 max-w-xl text-balance text-base leading-7 text-zinc-400 sm:text-lg">
+            One list from {SOURCES.join(", ").replace(/, (?=[^,]*$)/, " and ")}. Say what you are after and it shows the ones that fit.
+          </p>
 
-            <p className="max-w-2xl text-balance text-base leading-7 text-zinc-300 sm:text-xl sm:leading-8">
-              Find the hackathon that fits your goal before it closes.
-            </p>
-            <p className="mt-3 max-w-xl text-sm leading-6 text-zinc-400 sm:mt-4 sm:text-base sm:leading-7">
-              Devpost, Devfolio, Unstop, MLH and Luma in one list. Say what you want: placement, big cash, international, a theme, a city.
-            </p>
-
-            <div className="mt-8 w-full max-w-xl text-left sm:mt-10">
-              <GoalBox large onSubmit={(goal) => (goal ? onGoal(goal) : onScan())} />
-            </div>
-
-            <div className="mt-5 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center">
-              <Button variant="secondary" size="lg" onClick={onScan} className="w-full px-8 text-base sm:w-auto">
-                <span className="relative flex items-center gap-3">
-                  Show everything
-                  <ArrowRight className="h-4 w-4" />
-                </span>
-              </Button>
-            </div>
-
-            <div className="mt-6 flex w-full flex-col items-center gap-3 text-center sm:mt-8">
-              <p className="text-sm text-zinc-500 sm:text-base">Wanna contribute?</p>
-              <p className="text-sm text-zinc-500 sm:text-base">
-                <span className="inline-flex items-center gap-1">
-                  <Handshake className="h-4 w-4 text-emerald-400" />
-                  Star and Explore the Repo!
-                </span>
-              </p>
-              <div className="flex flex-wrap items-center justify-center gap-3">
-                <Button asChild variant="secondary" size="sm" className="gap-2">
-                  <a href={repoUrl} target="_blank" rel="noreferrer">
-                    <Star className="h-4 w-4 text-amber-400" />
-                    Star on GitHub
-                  </a>
-                </Button>
-                <Button asChild variant="ghost" size="sm" className="gap-2 border border-white/10 bg-white/5 text-zinc-200 hover:bg-white/10">
-                  <a href={profileUrl} target="_blank" rel="noreferrer">
-                    <Github className="h-4 w-4" />
-                    Built by Venky1209
-                  </a>
-                </Button>
-              </div>
-              <p className="text-[11px] leading-5 text-zinc-500 sm:text-xs">
-                <a href="https://icons8.com/icon/n4PmVb0fsj2t/radar" target="_blank" rel="noreferrer" className="underline decoration-zinc-500/60 underline-offset-4 transition hover:text-zinc-300 hover:decoration-zinc-300">
-                  Radar
-                </a>{" "}
-                icon by{" "}
-                <a href="https://icons8.com" target="_blank" rel="noreferrer" className="underline decoration-zinc-500/60 underline-offset-4 transition hover:text-zinc-300 hover:decoration-zinc-300">
-                  Icons8
-                </a>
-              </p>
-            </div>
+          <div className="mx-auto mt-8 max-w-xl text-left">
+            <GoalBox large onSubmit={(goal) => (goal ? onGoal(goal) : onScan())} />
           </div>
-        </div>
-      </motion.div>
-    </div>
+
+          <button
+            type="button"
+            onClick={onScan}
+            className="mt-6 inline-flex items-center gap-1.5 text-sm text-zinc-400 underline-offset-4 transition hover:text-white hover:underline"
+          >
+            or browse all {hackathons.length}
+            <ArrowRight className="h-3.5 w-3.5" />
+          </button>
+        </section>
+
+        {closingSoon.length ? (
+          <section className="mt-16 sm:mt-20" aria-labelledby="closing-soon">
+            <div className="mb-4 flex items-end justify-between gap-3">
+              <h2 id="closing-soon" className="flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.18em] text-amber-300">
+                <Clock className="h-4 w-4" />
+                Closing in the next 3 days
+              </h2>
+              <button type="button" onClick={() => onGoal("closing soon")} className="shrink-0 text-xs text-zinc-400 hover:text-white">
+                See all
+              </button>
+            </div>
+            <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              {closingSoon.map((h) => (
+                <li key={h.id}>
+                  <a
+                    href={h.registration_link}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="group flex h-full flex-col rounded-2xl border border-white/5 bg-[#1A1A1F] p-4 transition hover:border-white/15"
+                  >
+                    <div className="flex items-center justify-between text-[11px] uppercase tracking-wider text-zinc-500">
+                      <span>{h.source}</span>
+                      <span className="font-semibold text-amber-300">{closesText(h)}</span>
+                    </div>
+                    <p className="mt-2 line-clamp-2 font-semibold leading-snug text-white">{h.title}</p>
+                    <div className="mt-auto flex items-center justify-between pt-3 text-xs text-zinc-400">
+                      <span className="truncate">
+                        {h.prize_pool !== "Not listed" ? h.prize_pool : "Prize not listed"} · {h.mode === "online" ? "Online" : h.city || h.location}
+                      </span>
+                      <ArrowUpRight className="h-4 w-4 shrink-0 text-zinc-500 transition group-hover:text-white" />
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : null}
+
+        <div className="flex-1" />
+        <footer className="mt-16 flex flex-col items-center gap-3 border-t border-white/5 py-8 text-xs text-zinc-500 sm:mt-20 sm:flex-row sm:justify-between">
+          <span>
+            Built by{" "}
+            <a href={profileUrl} target="_blank" rel="noreferrer" className="text-zinc-300 hover:text-white">
+              Venky1209
+            </a>
+            . Data from public listings, checked daily.
+          </span>
+          <span className="flex items-center gap-4">
+            <a href={repoUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 hover:text-white">
+              <Star className="h-3.5 w-3.5 text-amber-400" />
+              Star the repo
+            </a>
+            <a href="https://icons8.com/icon/n4PmVb0fsj2t/radar" target="_blank" rel="noreferrer" className="hover:text-white">
+              Radar icon by Icons8
+            </a>
+          </span>
+        </footer>
+      </div>
+    </motion.div>
   );
 }
