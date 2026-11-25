@@ -60,7 +60,7 @@ export function matchesStatus(hackathon: HackathonRow, status: HackathonFilters[
   }
 
   if (status === "closing-soon") {
-    return hackathon.status !== "expired" && isClosingSoon(hackathon.end_date);
+    return hackathon.status !== "expired" && isClosingSoon(hackathon.deadline || hackathon.end_date);
   }
 
   return hackathon.status === status;
@@ -74,11 +74,15 @@ export function sortHackathons(hackathons: HackathonRow[], sortMode: HackathonFi
   const items = [...hackathons];
 
   if (sortMode === "deadline") {
-    return items.sort((left, right) => parseISO(left.end_date).getTime() - parseISO(right.end_date).getTime());
+    return items.sort(
+      (left, right) => parseISO(left.deadline || left.end_date).getTime() - parseISO(right.deadline || right.end_date).getTime(),
+    );
   }
 
   if (sortMode === "prize") {
-    return items.sort((left, right) => derivePrizeScore(right.prize_pool) - derivePrizeScore(left.prize_pool));
+    return items.sort(
+      (left, right) => (right.prize_usd ?? derivePrizeScore(right.prize_pool)) - (left.prize_usd ?? derivePrizeScore(left.prize_pool)),
+    );
   }
 
   return items.sort((left, right) => {

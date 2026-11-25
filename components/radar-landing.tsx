@@ -5,15 +5,18 @@ import { motion } from "framer-motion";
 import { ArrowRight, Github, Handshake, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { GoalBox } from "@/components/goal-box";
 
 const repoUrl = "https://github.com/Venky1209/HackRadar";
 const profileUrl = "https://github.com/Venky1209";
 
 interface RadarLandingProps {
   onScan: () => void;
+  onGoal: (goal: string) => void;
+  eventCount: number;
 }
 
-export function RadarLanding({ onScan }: RadarLandingProps) {
+export function RadarLanding({ onScan, onGoal, eventCount }: RadarLandingProps) {
   return (
     <div className="relative flex h-[100svh] items-center justify-center overflow-hidden px-3 py-4 sm:px-4 sm:py-6">
       <div className="absolute inset-0 opacity-20" />
@@ -28,7 +31,7 @@ export function RadarLanding({ onScan }: RadarLandingProps) {
           <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
             <Badge variant="muted" className="mb-4 gap-2 border-white/10 bg-[#24242B] px-3 py-2 text-zinc-200 sm:mb-6 sm:px-4">
               <Image src="/icon.png" alt="" width={14} height={14} className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              Curated hackathon radar
+              {eventCount} open hackathons, refreshed daily
             </Badge>
 
             <div className="relative mb-6 sm:mb-8">
@@ -43,16 +46,20 @@ export function RadarLanding({ onScan }: RadarLandingProps) {
             </div>
 
             <p className="max-w-2xl text-balance text-base leading-7 text-zinc-300 sm:text-xl sm:leading-8">
-              Curated hackathons in one calm, easy-to-scan workspace.
+              Find the hackathon that fits your goal before it closes.
             </p>
             <p className="mt-3 max-w-xl text-sm leading-6 text-zinc-400 sm:mt-4 sm:text-base sm:leading-7">
-              Built for students and builders who want a cleaner shortlist: useful deadlines, meaningful signals, and fewer distractions.
+              Devpost, Devfolio, Unstop, MLH and Luma in one list. Say what you want: placement, big cash, international, a theme, a city.
             </p>
 
-            <div className="mt-8 flex w-full flex-col gap-3 sm:mt-10 sm:w-auto sm:flex-row sm:items-center">
-              <Button variant="default" size="lg" onClick={onScan} className="w-full px-8 text-base sm:w-auto">
+            <div className="mt-8 w-full max-w-xl text-left sm:mt-10">
+              <GoalBox large onSubmit={(goal) => (goal ? onGoal(goal) : onScan())} />
+            </div>
+
+            <div className="mt-5 flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center">
+              <Button variant="secondary" size="lg" onClick={onScan} className="w-full px-8 text-base sm:w-auto">
                 <span className="relative flex items-center gap-3">
-                  Open radar
+                  Show everything
                   <ArrowRight className="h-4 w-4" />
                 </span>
               </Button>

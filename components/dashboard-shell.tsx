@@ -36,6 +36,9 @@ import { filterHackathons } from "@/lib/filters";
 import { derivePrizeScore, formatCountdown, formatHackathonDateRange, isClosingSoon } from "@/lib/date";
 import type { HackathonFilters, HackathonMode, HackathonRow, LocationPreset } from "@/lib/types";
 import { useHackathonStore } from "@/store/use-hackathon-store";
+import { GoalBox, MatchReasons } from "@/components/goal-box";
+import { searchGoal } from "@/lib/goal";
+import refreshReport from "@/data/refresh-report.json";
 
 const repoUrl = "https://github.com/Venky1209/HackRadar";
 const profileUrl = "https://github.com/Venky1209";
@@ -113,6 +116,9 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
   const setViewMode = useHackathonStore((state) => state.setViewMode);
   const setSortMode = useHackathonStore((state) => state.setSortMode);
   const deferredSearch = useDeferredValue(filters.search);
+  const goal = useHackathonStore((state) => state.goal);
+  const setGoal = useHackathonStore((state) => state.setGoal);
+  const deferredGoal = useDeferredValue(goal);
   const [now, setNow] = useState(Date.now());
   const [submitOpen, setSubmitOpen] = useState(false);
   const [reportTarget, setReportTarget] = useState<HackathonRow | null>(null);
@@ -128,12 +134,23 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
   // Reset pagination whenever filters or search changes
   useEffect(() => {
     setDisplayLimit(LOAD_MORE_STEP);
-  }, [filters, deferredSearch]);
+  }, [filters, deferredSearch, deferredGoal]);
 
-  const filteredHackathons = filterHackathons(hackathons, {
+  // Keep the goal in the URL so a search can be shared as a link.
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    if (deferredGoal.trim()) url.searchParams.set("q", deferredGoal.trim());
+    else url.searchParams.delete("q");
+    window.history.replaceState(null, "", url.toString());
+  }, [deferredGoal]);
+
+  const baseHackathons = filterHackathons(hackathons, {
     ...filters,
     search: deferredSearch,
   });
+  const goalResult = deferredGoal.trim() ? searchGoal(baseHackathons, deferredGoal) : null;
+  const filteredHackathons = goalResult ? goalResult.matches.map((m) => m.hackathon) : baseHackathons;
+  const reasonsById = new Map(goalResult?.matches.map((m) => [m.hackathon.id, m.reasons]) ?? []);
 
   const activeFilterCount = countActiveFilters(filters);
   const displayedHackathons = filteredHackathons.slice(0, displayLimit);
@@ -172,14 +189,24 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
               <div className="max-w-3xl">
                 <Badge variant="muted" className="mb-3 gap-2 border-white/5 bg-white/5 px-3 py-2 text-zinc-200 sm:mb-4 sm:px-4">
                   <Image src="/icon.png" alt="" width={14} height={14} className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-                  HackRadar — curated feed
+                  HackRadar, refreshed daily
                 </Badge>
-                <h1 className="text-2xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">Curated opportunities, without the clutter.</h1>
+                <h1 className="text-2xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">Every open hackathon, before it closes.</h1>
                 <p className="mt-3 max-w-2xl text-sm leading-6 text-zinc-400 sm:text-base sm:leading-7">
-                  Filter by city, deadline, prize pool, and PPO potential.
+                  {hackathons.length} open events from Devpost, Devfolio, Unstop, MLH and Luma. Closing soonest first.
                 </p>
 
-                <div className="mt-5 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
+                <div className="mt-5 max-w-2xl">
+                  <GoalBox
+                    value={goal}
+                    onChange={setGoal}
+                    understood={goalResult?.goal.understood}
+                    dropped={goalResult?.dropped}
+                    resultCount={goalResult ? goalResult.matches.length : undefined}
+                  />
+                </div>
+
+                <div className="mt-5 hidden gap-2 sm:flex sm:flex-wrap sm:gap-3">
                   <StatChip label="Visible" value={visibleCount} />
                   <StatChip label="Major" value={majorCount} />
                   <StatChip label="PPO" value={ppoCount} />
@@ -188,7 +215,7 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
                 </div>
               </div>
 
-              <div className="flex flex-col gap-3 lg:items-end">
+              <div className="hidden flex-col gap-3 sm:flex lg:items-end">
                 <div className="rounded-full border border-white/5 bg-white/5 px-4 py-2 text-[11px] uppercase tracking-[0.24em] text-zinc-400 sm:text-xs">
                   {refreshAt ? `Last scan ${format(refreshAt, "hh:mm a")}` : "Fresh feed loaded"}
                 </div>
@@ -335,11 +362,11 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
               {filters.viewMode === "grid" ? (
                 <div className="grid grid-cols-2 gap-2 xl:grid-cols-2 2xl:grid-cols-3">
                   {displayedHackathons.map((hackathon, index) => (
-                    <HackathonCard key={hackathon.id} hackathon={hackathon} index={index} now={now} onReport={() => setReportTarget(hackathon)} />
+                    <HackathonCard key={hackathon.id} hackathon={hackathon} index={index} now={now} reasons={reasonsById.get(hackathon.id)} onReport={() => setReportTarget(hackathon)} />
                   ))}
                 </div>
               ) : (
-                <MonthListView hackathons={displayedHackathons} onReport={(hackathon) => setReportTarget(hackathon)} />
+                <MonthListView hackathons={displayedHackathons} reasonsById={reasonsById} grouped={!goalResult} onReport={(hackathon) => setReportTarget(hackathon)} />
               )}
 
               {remaining > 0 && (
@@ -359,7 +386,12 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
               )}
             </>
           ) : (
-            <EmptyState onReset={resetFilters} />
+            <EmptyState
+              onReset={() => {
+                resetFilters();
+                setGoal("");
+              }}
+            />
           )}
         </section>
       </main>
@@ -395,7 +427,7 @@ export function DashboardShell({ hackathons, onRefreshScan, refreshAt }: Dashboa
               </Button>
             </div>
           </div>
-          <p className="mt-4 text-[11px] uppercase tracking-[0.28em] text-slate-500">Data refreshed April 2026</p>
+          <p className="mt-4 text-[11px] uppercase tracking-[0.28em] text-slate-500">Data refreshed {format(parseISO(refreshReport.ranAt), "d MMM yyyy, HH:mm")} UTC</p>
           <p className="mt-2 text-[11px] leading-5 text-slate-500">
             <a href="https://icons8.com/icon/n4PmVb0fsj2t/radar" target="_blank" rel="noreferrer" className="underline decoration-slate-500/60 underline-offset-4 transition hover:text-slate-300 hover:decoration-slate-300">
               Radar
@@ -734,14 +766,17 @@ function HackathonCard({
   hackathon,
   index,
   now,
+  reasons,
   onReport,
 }: {
   hackathon: HackathonRow;
   index: number;
   now: number;
+  reasons?: string[];
   onReport: () => void;
 }) {
-  const closingSoon = isClosingSoon(hackathon.end_date);
+  const closes = hackathon.deadline || hackathon.end_date;
+  const closingSoon = isClosingSoon(closes);
   const modeLabel = hackathon.mode.replace(/-/g, " ");
 
   return (
@@ -769,6 +804,7 @@ function HackathonCard({
                 {hackathon.status === "open" ? <span className="text-emerald-500 bg-emerald-500/10 px-2 py-0.5 rounded-sm">Open now</span> : <span className="text-zinc-500">{hackathon.status}</span>}
               </div>
               <h3 className="line-clamp-2 text-[13px] font-semibold leading-5 tracking-tight text-white sm:text-2xl sm:leading-tight">{hackathon.title}</h3>
+              <MatchReasons reasons={reasons} />
             </div>
 
             <Button variant="ghost" size="icon" onClick={onReport} className="shrink-0 rounded-full text-zinc-500 hover:text-white max-md:h-6 max-md:w-6">
@@ -798,7 +834,7 @@ function HackathonCard({
 
           <div className="mt-auto space-y-2.5 pt-0.5 sm:pt-2 sm:space-y-4">
             <div className="grid gap-1.5 sm:grid-cols-2 sm:gap-3">
-              <MetricCard label="Countdown" value={formatCountdown(hackathon.end_date)} />
+              <MetricCard label="Closes in" value={formatCountdown(closes)} />
               <MetricCard label="Prize pool" value={hackathon.prize_pool} accent />
             </div>
 
@@ -827,15 +863,22 @@ function HackathonCard({
 
 function MonthListView({
   hackathons,
+  reasonsById,
+  grouped: groupByMonth,
   onReport,
 }: {
   hackathons: HackathonRow[];
+  reasonsById: Map<string, string[]>;
+  grouped: boolean;
   onReport: (hackathon: HackathonRow) => void;
 }) {
   const grouped = new Map<string, HackathonRow[]>();
 
+  // Goal results keep their ranking order in one block; the plain list groups by closing month.
   for (const hackathon of hackathons) {
-    const monthKey = format(parseISO(hackathon.start_date), "MMMM yyyy");
+    const monthKey = groupByMonth
+      ? `Closing in ${format(parseISO(hackathon.deadline || hackathon.end_date), "MMMM yyyy")}`
+      : "Best matches for your goal";
     const current = grouped.get(monthKey) ?? [];
     current.push(hackathon);
     grouped.set(monthKey, current);
@@ -847,7 +890,7 @@ function MonthListView({
         <Card key={month} className="border-white/5 bg-[#1A1A1F] shadow-sm">
           <CardHeader className="border-b border-white/5 pb-4">
             <CardTitle>{month}</CardTitle>
-            <CardDescription>{entries.length} curated events in this month</CardDescription>
+            <CardDescription>{entries.length} events</CardDescription>
           </CardHeader>
           <CardContent className="divide-y divide-white/5 p-4 sm:p-5">
             {entries.map((hackathon) => (
@@ -863,13 +906,14 @@ function MonthListView({
                 <div className="relative z-10 grid gap-4 py-4 px-2 first:pt-4 last:pb-4 xl:grid-cols-[minmax(0,1fr)_auto] xl:items-center rounded-2xl transition hover:bg-zinc-800/40">
                   <div className="min-w-0 space-y-2">
                     <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium tracking-wide text-zinc-500 uppercase">
-                      <span className="text-zinc-500">{format(parseISO(hackathon.start_date), "MMM d")}</span>
+                      <span className="text-zinc-500">Closes {format(parseISO(hackathon.deadline || hackathon.end_date), "MMM d")}</span>
                       <span className="text-zinc-700 font-bold px-1">•</span>
                       {hackathon.ppo_possible ? <span className="text-zinc-500">PPO</span> : <span className="text-zinc-500">No PPO</span>}
                       <span className="text-zinc-700 font-bold px-1">•</span>
                       {hackathon.status === "open" ? <span className="text-emerald-500 bg-emerald-500/10 px-2 py-0.5 rounded-sm">Open</span> : <span>{hackathon.status}</span>}
                     </div>
                     <h3 className="truncate text-base font-semibold tracking-tight text-white sm:text-lg">{hackathon.title}</h3>
+                    <MatchReasons reasons={reasonsById.get(hackathon.id)} />
                     <p className="truncate text-sm leading-6 text-zinc-400">{hackathon.description}</p>
                     <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-[11px] uppercase tracking-widest text-zinc-500 leading-none pt-1">
                       <span>{formatHackathonDateRange(hackathon.start_date, hackathon.end_date)}</span>

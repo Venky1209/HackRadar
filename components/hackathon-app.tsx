@@ -15,7 +15,7 @@ interface HackRadarAppProps {
 }
 
 export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
-  const { hasScanned, setHasScanned } = useHackathonStore();
+  const { hasScanned, setHasScanned, setGoal } = useHackathonStore();
   const [screen, setScreen] = useState<"landing" | "scanning" | "dashboard">(
     hasScanned ? "dashboard" : "landing"
   );
@@ -25,10 +25,10 @@ export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
   const intervalRef = useRef<ReturnType<typeof setInterval> | null>(null);
   const scanMessages = useMemo(
     () => [
-      "Scanning LinkedIn... Devfolio... Unstop...",
-      `${initialHackathons.length} events found... removing weak signals...`,
-      "Filtering for prize, PPO, and organizer quality...",
-      "Locking in the major ones for students...",
+      "Loading today's scan of Devpost, Devfolio, Unstop, MLH and Luma...",
+      `${initialHackathons.length} open events... merging duplicates...`,
+      "Sorting by deadline, closing soonest first...",
+      "Reading prize, hiring and location signals...",
     ],
     [initialHackathons.length],
   );
@@ -71,6 +71,22 @@ export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
     }, 3050);
   };
 
+  // A shared link like /?q=placement skips the landing and opens the results.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("q");
+    if (q) {
+      setGoal(q);
+      setHasScanned(true);
+      setScreen("dashboard");
+    }
+  }, [setGoal, setHasScanned]);
+
+  const openWithGoal = (goal: string) => {
+    setGoal(goal);
+    setHasScanned(true);
+    setScreen("dashboard");
+  };
+
   useEffect(() => {
     return () => {
       if (timeoutRef.current) {
@@ -106,7 +122,7 @@ export function HackRadarApp({ initialHackathons }: HackRadarAppProps) {
   return (
     <div className={screen === "landing" || screen === "scanning" ? "relative min-h-[100svh] overflow-hidden" : "relative min-h-[100svh] overflow-x-hidden"}>
       <AnimatePresence mode="wait">
-        {screen === "landing" ? <RadarLanding key="landing" onScan={() => beginScan(false)} /> : null}
+        {screen === "landing" ? <RadarLanding key="landing" onScan={() => beginScan(false)} onGoal={openWithGoal} eventCount={initialHackathons.length} /> : null}
       </AnimatePresence>
 
       {screen !== "landing" ? (

@@ -17,6 +17,8 @@ const defaultFilters: HackathonFilters = {
 
 interface HackathonStore {
   filters: HackathonFilters;
+  goal: string;
+  setGoal: (value: string) => void;
   hasScanned: boolean;
   setHasScanned: (value: boolean) => void;
   setFilter: <Key extends keyof HackathonFilters>(key: Key, value: HackathonFilters[Key]) => void;
@@ -27,6 +29,8 @@ interface HackathonStore {
 
 export const useHackathonStore = create<HackathonStore>((set) => ({
   filters: defaultFilters,
+  goal: "",
+  setGoal: (value) => set({ goal: value }),
   hasScanned: false,
   setHasScanned: (value) => set({ hasScanned: value }),
   setFilter: (key, value) =>

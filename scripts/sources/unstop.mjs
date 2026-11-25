@@ -47,8 +47,8 @@ export async function fetchUnstop() {
           themes,
           hiring: ppo ? "pre-placement offer" : hiringEvidence(x.title, ...(x.prizes || []).map((p) => p.others)),
           students: eligible.some((e) => /student|undergrad|postgrad/i.test(e)) || (elig.sector || []).includes("students") || null,
-          // Unstop is mostly India-only; "global" stays unknown unless the event is online with no location limit.
-          global: online && (!elig.locations || elig.locations.length === 0) && elig.location_type === "all" ? true : null,
+          // Unstop lists India-run events; "online" there rarely means open to other countries.
+          global: null,
           organiser: x.organisation?.name,
           image: x.logoUrl2,
         }),

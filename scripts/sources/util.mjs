@@ -89,6 +89,32 @@ export function countryFromCode(code) {
   }
 }
 
+// Known country names (from Intl), plus common short forms, so venue names never pass as countries.
+const COUNTRIES = new Map();
+for (let a = 65; a <= 90; a += 1) {
+  for (let b = 65; b <= 90; b += 1) {
+    const code = String.fromCharCode(a, b);
+    const name = countryFromCode(code);
+    if (name && name !== code) COUNTRIES.set(name.toLowerCase(), name);
+  }
+}
+for (const [alias, name] of [["usa", "United States"], ["us", "United States"], ["uk", "United Kingdom"], ["uae", "United Arab Emirates"]]) {
+  COUNTRIES.set(alias, name);
+}
+const US_STATES = new Set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split(" "));
+const CA_PROVINCES = new Set("ON QC BC AB MB SK NS NB NL PE".split(" "));
+const INDIA_CITIES = /\b(bengaluru|bangalore|chennai|mumbai|delhi|new delhi|hyderabad|pune|kolkata|noida|gurugram|gurgaon|ahmedabad|jaipur|kochi|coimbatore|chandigarh|bhubaneswar|indore|lucknow|mohali|patiala)\b/i;
+
+export function normaliseCountry(raw, cityHint = "") {
+  const text = String(raw || "").replace(/[.\s]+$/, "").trim();
+  const known = COUNTRIES.get(text.toLowerCase());
+  if (known) return known;
+  if (US_STATES.has(text)) return "United States";
+  if (CA_PROVINCES.has(text)) return "Canada";
+  if (INDIA_CITIES.test(`${text} ${cityHint}`)) return "India";
+  return null;
+}
+
 export function iso(value) {
   if (!value) return null;
   const date = new Date(value);
@@ -97,6 +123,9 @@ export function iso(value) {
 
 // An event in the shared shape every fetcher returns. Unknown values stay null, never guessed.
 export function makeEvent(fields) {
+  const country = fields.country ? normaliseCountry(fields.country, fields.city) : null;
+  // When the "country" was really a venue or city, keep it as the place text instead of losing it.
+  const city = fields.city || (fields.country && !country ? String(fields.country).trim() : null);
   return {
     title: String(fields.title || "").trim(),
     url: fields.url,
@@ -106,8 +135,8 @@ export function makeEvent(fields) {
     start: iso(fields.start),
     end: iso(fields.end),
     mode: fields.mode ?? null, // "online" | "in-person" | "hybrid"
-    city: fields.city || null,
-    country: fields.country || null,
+    city: city || null,
+    country,
     prize_amount: fields.prize_amount || null,
     prize_currency: fields.prize_currency || null,
     themes: [...new Set((fields.themes || []).map((t) => String(t).trim()).filter(Boolean))].slice(0, 8),
