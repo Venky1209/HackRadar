@@ -1,34 +1,34 @@
 {
-  "ranAt": "2026-11-28T08:19:44.013Z",
+  "ranAt": "2026-11-29T07:51:31.377Z",
   "sources": {
     "Devpost": {
       "ok": true,
-      "count": 130,
-      "ms": 9521
+      "count": 131,
+      "ms": 8685
     },
     "MLH": {
       "ok": true,
       "count": 24,
-      "ms": 199
+      "ms": 129
     },
     "Devfolio": {
       "ok": true,
       "count": 30,
-      "ms": 1635
+      "ms": 1500
     },
     "Unstop": {
       "ok": true,
-      "count": 186,
-      "ms": 16530
+      "count": 183,
+      "ms": 13293
     },
     "Luma": {
       "ok": true,
-      "count": 75,
-      "ms": 715
+      "count": 71,
+      "ms": 973
     }
   },
-  "total": 424,
+  "total": 422,
   "failures": [],
-  "raw": 445,
+  "raw": 439,
   "failed": null
 }
