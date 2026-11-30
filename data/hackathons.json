@@ -1,961 +1,5 @@
 [
   {
-    "id": "c3602f83-6f9b-4f9a-8869-8d04f5fd236c",
-    "title": "Code Fort 2027",
-    "description": "By Chandigarh University (CU), Ajitgarh, Punjab on Unstop.",
-    "start_date": "2026-11-17T18:30:00.000Z",
-    "end_date": "2026-11-29T17:31:00.000Z",
-    "deadline": "2026-11-29T17:31:00.000Z",
-    "mode": "in-person",
-    "location": "Mohali, India",
-    "city": "Mohali",
-    "country": "India",
-    "prize_pool": "₹1,75,000",
-    "prize_amount": 175000,
-    "prize_currency": "INR",
-    "prize_usd": 2100,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "IoT Security",
-      "Network Security Implementation",
-      "Wireless Communication",
-      "IoT Protocols",
-      "Cybersecurity Frameworks"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Chandigarh University (CU), Ajitgarh, Punjab",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6afe949bb3744_Screenshot_2023-12-13_at_12.37.47_PM.png",
-    "registration_link": "https://unstop.com/hackathons/code-fort-2027-chandigarh-university-cu-ajitgarh-punjab-1817736",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "b6595f72-ce35-4731-8041-22e94e25c029",
-    "title": "Clash of Commits",
-    "description": "Every commit is a battle!",
-    "start_date": "2026-12-04T04:30:00.000Z",
-    "end_date": "2026-12-05T12:30:00.000Z",
-    "deadline": "2026-11-29T18:29:00.000Z",
-    "mode": "in-person",
-    "location": "Chennai, India",
-    "city": "Chennai",
-    "country": "India",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": null,
-    "image": "https://assets.devfolio.co/hackathons/2689d878c21e4cf1a61a50f5104587f0/assets/logo/768.png",
-    "registration_link": "https://clash-of-commits.devfolio.co",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Devfolio",
-    "sources": [
-      "Devfolio"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "756ad75f-8c6e-4082-857a-e5f33fa70158",
-    "title": "Founders' House Kolkata",
-    "description": "Build. Validate. Launch.",
-    "start_date": "2026-11-08T18:30:00.000Z",
-    "end_date": "2026-11-29T18:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "in-person",
-    "location": "Location not listed",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": null,
-    "image": "https://assets.devfolio.co/hackathons/cdf2af90c090403a9db2f0162a99b687/assets/logo/968.jpeg",
-    "registration_link": "https://founders-house-kolkata.devfolio.co",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devfolio",
-    "sources": [
-      "Devfolio"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "2d254845-de4d-4e34-8758-0ffc0156b9b3",
-    "title": "Craft N Code (Telangana)",
-    "description": "By International Institute of Information Technology (IIIT), Bhubaneswar on Unstop.",
-    "start_date": "2026-08-29T18:31:00.000Z",
-    "end_date": "2027-02-06T10:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "₹50,000",
-    "prize_amount": 50000,
-    "prize_currency": "INR",
-    "prize_usd": 600,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Problem Solving",
-      "Technical Skills",
-      "Creativity",
-      "Ideation",
-      "Teamwork and Collaboration",
-      "Communication Skills",
-      "Attention to Detail",
-      "Critical Thinking"
-    ],
-    "students": true,
-    "global": true,
-    "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
-    "registration_link": "https://unstop.com/hackathons/craft-n-code-telangana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1746232",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "81662eb4-700a-4718-8ba6-1af73e4bded3",
-    "title": "Craft N Code (Haryana)",
-    "description": "By International Institute of Information Technology (IIIT), Bhubaneswar on Unstop.",
-    "start_date": "2026-08-28T13:00:00.000Z",
-    "end_date": "2027-02-06T10:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "₹50,000",
-    "prize_amount": 50000,
-    "prize_currency": "INR",
-    "prize_usd": 600,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Problem Solving",
-      "Technical Skills",
-      "Creativity",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills",
-      "Communication Skills",
-      "Attention to Detail",
-      "Critical Thinking"
-    ],
-    "students": true,
-    "global": true,
-    "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
-    "registration_link": "https://unstop.com/hackathons/craft-n-code-haryana-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1746142",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "45183d05-b46f-4d89-86e9-dc88672df2be",
-    "title": "Craft N Code (Delhi)",
-    "description": "By International Institute of Information Technology (IIIT), Bhubaneswar on Unstop.",
-    "start_date": "2026-08-29T18:31:00.000Z",
-    "end_date": "2027-02-06T10:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "₹50,000",
-    "prize_amount": 50000,
-    "prize_currency": "INR",
-    "prize_usd": 600,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Problem Solving",
-      "Technical Skills",
-      "Creativity",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills",
-      "Communication Skills",
-      "Attention to Detail",
-      "Critical Thinking"
-    ],
-    "students": true,
-    "global": true,
-    "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
-    "registration_link": "https://unstop.com/hackathons/craft-n-code-delhi-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1746233",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "c1675990-4a06-4c92-82a1-9aa3d3ba317e",
-    "title": "Craft N Code (Tamil Nadu)",
-    "description": "By International Institute of Information Technology (IIIT), Bhubaneswar on Unstop.",
-    "start_date": "2026-08-29T18:31:00.000Z",
-    "end_date": "2027-02-06T10:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "₹50,000",
-    "prize_amount": 50000,
-    "prize_currency": "INR",
-    "prize_usd": 600,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Problem Solving",
-      "Creativity",
-      "Technical Skills",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills",
-      "Communication Skills",
-      "Attention to Detail",
-      "Critical Thinking"
-    ],
-    "students": true,
-    "global": true,
-    "organiser": "International Institute of Information Technology (IIIT), Bhubaneswar",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6a7c962bc8992_20260729_010736.png",
-    "registration_link": "https://unstop.com/hackathons/craft-n-code-tamil-nadu-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology--1746234",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "255b409f-884f-40e1-8809-bb905fe1af56",
-    "title": "Campus to Cloud Hackathon",
-    "description": "By Indian Institute of Technology (IIT), Bombay on Unstop.",
-    "start_date": "2026-11-18T18:30:00.000Z",
-    "end_date": "2026-11-29T18:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "₹1,50,000",
-    "prize_amount": 150000,
-    "prize_currency": "INR",
-    "prize_usd": 1800,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "AWS (Amazon Web Services)",
-      "Cloud computing",
-      "Solution Design",
-      "Software Development Life Cycle (SDLC)",
-      "System Integration"
-    ],
-    "students": true,
-    "global": true,
-    "organiser": "Indian Institute of Technology (IIT), Bombay",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6afec8c250739_",
-    "registration_link": "https://unstop.com/hackathons/campus-to-cloud-hackathon-iit-bombay-1818968",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "f31b62ea-5fa8-49ea-8740-2119414d2327",
-    "title": "Flare",
-    "description": "By Hoollow on Unstop.",
-    "start_date": "2026-11-05T18:30:00.000Z",
-    "end_date": "2026-11-29T18:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Innovation Management",
-      "Ideation",
-      "Problem Solving",
-      "Creativity",
-      "Software Development Life Cycle (SDLC)"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Hoollow",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeccfb1387e7_untitled_design_2.png",
-    "registration_link": "https://unstop.com/hackathons/flare-hoollow-1797543",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "7e2ed3f9-0969-4ed5-8642-422adce7dbd0",
-    "title": "VYTRON'26 Hackathon",
-    "description": "By Droidecks on Unstop.",
-    "start_date": "2026-11-05T18:30:00.000Z",
-    "end_date": "2026-11-29T18:30:00.000Z",
-    "deadline": "2026-11-29T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "₹1,00,000",
-    "prize_amount": 100000,
-    "prize_currency": "INR",
-    "prize_usd": 1200,
-    "ppo_possible": true,
-    "hiring_signal": "internship",
-    "themes": [
-      "Problem Solving",
-      "Public Speaking and Presentation Skills",
-      "Technical Communication",
-      "Creativity",
-      "Teamwork and Collaboration"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Droidecks",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb80e76959e_logo.png",
-    "registration_link": "https://unstop.com/hackathons/vytron26-droidecks-1786652",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "bf403c3f-816f-41af-8629-054d3068eba8",
-    "title": "Anveshak: Open-World Object Detection for Remote Sensing",
-    "description": "By Indian Institute of Technology (IIT), Bombay on Unstop.",
-    "start_date": "2026-11-18T18:30:00.000Z",
-    "end_date": "2026-11-29T18:31:00.000Z",
-    "deadline": "2026-11-29T18:31:00.000Z",
-    "mode": "in-person",
-    "location": "Powai, India",
-    "city": "Powai",
-    "country": "India",
-    "prize_pool": "₹1,50,000",
-    "prize_amount": 150000,
-    "prize_currency": "INR",
-    "prize_usd": 1800,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Remote sensing and digital Image processing",
-      "Image Recognition",
-      "Machine Learning Concepts",
-      "Pattern Recognition",
-      "Artificial Intelligence (AI)"
-    ],
-    "students": true,
-    "global": null,
-    "organiser": "Indian Institute of Technology (IIT), Bombay",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6afeb96e9d03a_",
-    "registration_link": "https://unstop.com/hackathons/anveshak-open-world-object-detection-for-remote-sensing-iit-bombay-1818894",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "be533a25-6bd1-4558-8985-59de53e1e6ad",
-    "title": "National Research & Cloud Innovation Challenge Season 4 by 3SVK — Powered by Adaption Labs | 4.9K+ Registrations",
-    "description": "By Jawaharlal Nehru Technological University (JNTUH), Hyderabad on Unstop.",
-    "start_date": "2026-03-03T18:30:00.000Z",
-    "end_date": "2026-12-20T18:29:00.000Z",
-    "deadline": "2026-11-29T19:29:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "$100",
-    "prize_amount": 100,
-    "prize_currency": "USD",
-    "prize_usd": 100,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Innovation Management",
-      "Microsoft Azure",
-      "Problem Solving"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Jawaharlal Nehru Technological University (JNTUH), Hyderabad",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-69f2a80ba2005_amd_cloud_computind-unstop.jpg",
-    "registration_link": "https://unstop.com/hackathons/cloud-innovation-challenge-jawaharlal-nehru-technological-university-jntuh-hyderabad-1652247",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "6eb1754f-464b-479f-8cd9-6aa8ec7f9bbd",
-    "title": "STEM2Connect AI Hackathon",
-    "description": "Hosted by STEM2Connect on Devpost.",
-    "start_date": "2026-10-17T12:00:00.000Z",
-    "end_date": "2026-11-29T23:59:00.000Z",
-    "deadline": "2026-11-29T23:59:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "USD",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Web"
-    ],
-    "students": null,
-    "global": true,
-    "organiser": "STEM2Connect",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png",
-    "registration_link": "https://stem2connect-online-hackathon.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "37baa0e7-c564-4145-8126-79ac6ccd77d4",
-    "title": "hackaTUM 2026",
-    "description": "Hosted by Technical University of Munich on Devpost.",
-    "start_date": "2026-11-27T12:00:00.000Z",
-    "end_date": "2026-11-29T23:59:00.000Z",
-    "deadline": "2026-11-29T23:59:00.000Z",
-    "mode": "in-person",
-    "location": "Technical University of Munich, FMI",
-    "city": "Technical University of Munich",
-    "country": "FMI",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "EUR",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Enterprise"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Technical University of Munich",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/641/200/datas/medium_square.png",
-    "registration_link": "https://hackatum26.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "28035b7a-a210-4b79-886a-125d7a2361f0",
-    "title": "Creators AI Winter Challenge",
-    "description": "Hosted by Creators AI on Devpost.",
-    "start_date": "2026-11-19T12:00:00.000Z",
-    "end_date": "2026-11-29T23:59:00.000Z",
-    "deadline": "2026-11-29T23:59:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "USD",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Enterprise",
-      "Fintech",
-      "Productivity"
-    ],
-    "students": null,
-    "global": true,
-    "organiser": "Creators AI ",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
-    "registration_link": "https://creators-ai-winter-challenge.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "8552b2df-16ef-459e-8756-98a7e4468daf",
-    "title": "K-Dub Hacks",
-    "description": "Hosted by AWS Student Builders Group - Laurier on Devpost.",
-    "start_date": "2026-11-27T12:00:00.000Z",
-    "end_date": "2026-11-29T23:59:00.000Z",
-    "deadline": "2026-11-29T23:59:00.000Z",
-    "mode": "in-person",
-    "location": "Spur Innovation Center, Spur Innovation Center",
-    "city": "Spur Innovation Center",
-    "country": "Spur Innovation Center",
-    "prize_pool": "$448,000",
-    "prize_amount": 448000,
-    "prize_currency": "USD",
-    "prize_usd": 448000,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Open Ended",
-      "Enterprise"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "AWS Student Builders Group - Laurier",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/767/103/datas/medium_square.png",
-    "registration_link": "https://k-dub-hacks.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "cdadcd80-55ed-4412-883d-9e717ee85bd5",
-    "title": "HackEPS2026",
-    "description": "Hosted by LleidaHack on Devpost.",
-    "start_date": "2026-11-28T12:00:00.000Z",
-    "end_date": "2026-11-29T23:59:00.000Z",
-    "deadline": "2026-11-29T23:59:00.000Z",
-    "mode": "in-person",
-    "location": "Universitat de Lleida, Universitat de Lleida",
-    "city": "Universitat de Lleida",
-    "country": "Universitat de Lleida",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "EUR",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
-      "Web"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "LleidaHack",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/013/159/datas/medium_square.jpg",
-    "registration_link": "https://hackeps2026.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "7606c1c0-f643-4c4b-83c4-2aace125a80c",
-    "title": "LooHacks",
-    "description": "Hosted by AWS Student Builder Group - WLU on Devpost.",
-    "start_date": "2026-11-27T12:00:00.000Z",
-    "end_date": "2026-11-29T23:59:00.000Z",
-    "deadline": "2026-11-29T23:59:00.000Z",
-    "mode": "in-person",
-    "location": "Spur Innovation Center - SPUR Campus, Spur Innovation Center - SPUR Campus",
-    "city": "Spur Innovation Center - SPUR Campus",
-    "country": "Spur Innovation Center - SPUR Campus",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "USD",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "E-commerce/Retail",
-      "Enterprise",
-      "Robotic Process Automation"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "AWS Student Builder Group - WLU",
-    "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-    "registration_link": "https://loohacks.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "24a26ae1-e659-4551-8794-44c20c9649b8",
-    "title": "Mosque & Madrassah Hackathon 2026",
-    "description": "Hosted by Faith Associates on Devpost.",
-    "start_date": "2026-11-27T12:00:00.000Z",
-    "end_date": "2026-11-29T23:59:00.000Z",
-    "deadline": "2026-11-29T23:59:00.000Z",
-    "mode": "in-person",
-    "location": "Thistle London Heathrow Terminal 5, Thistle London Heathrow Terminal 5",
-    "city": "Thistle London Heathrow Terminal 5",
-    "country": "Thistle London Heathrow Terminal 5",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "GBP",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Social Good"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Faith Associates",
-    "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
-    "registration_link": "https://mosque-expo-hackathon-2026.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "d1e25f66-76c0-456f-8689-1b1745d8a939",
-    "title": "Hackignite 1.0 – 24 Hours National Level Hackathon",
-    "description": "By Jain College of Engineering & Technology, Hubballi on Unstop.",
-    "start_date": "2026-11-07T18:30:00.000Z",
-    "end_date": "2026-11-30T01:00:00.000Z",
-    "deadline": "2026-11-30T01:00:00.000Z",
-    "mode": "in-person",
-    "location": "Hubballi, India",
-    "city": "Hubballi",
-    "country": "India",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Mobile Application Development",
-      "JavaScript",
-      "HTML",
-      "Problem Solving",
-      "Teamwork and Collaboration",
-      "Debugging",
-      "CSS",
-      "JSON Web Tokens (JWT)"
-    ],
-    "students": true,
-    "global": null,
-    "organiser": "Jain College of Engineering & Technology, Hubballi",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af0525a55786_whatsapp_image_2026-11-08_at_3_56_24_pm.jpeg",
-    "registration_link": "https://unstop.com/hackathons/hackignite-10-24-hours-national-level-hackathon-jain-college-of-engineering-technology-hubballi-1801378",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "047fdcf8-25a7-4345-84d6-3d716b359e90",
-    "title": "Build With Web Data Hackathon",
-    "description": "Build With Web Data Hackathon on Luma.",
-    "start_date": "2026-11-30T03:30:00.000Z",
-    "end_date": "2026-12-01T05:30:00.000Z",
-    "deadline": "2026-11-30T03:30:00.000Z",
-    "mode": "in-person",
-    "location": "Vidhani, India",
-    "city": "Vidhani",
-    "country": "India",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": "Personal",
-    "image": "https://images.lumacdn.com/uploads/pi/d6a6737b-2cfc-49b5-a85f-584935d5b8a4.png",
-    "registration_link": "https://luma.com/krhgootf",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Luma",
-    "sources": [
-      "Luma"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "883fb9ae-659f-4102-81c4-c60e7253d885",
-    "title": "Anna AI OS Founding Builder Challenge 2026",
-    "description": "By Talentsec Technology (Hong Kong) Limited on Unstop.",
-    "start_date": "2026-09-27T18:30:00.000Z",
-    "end_date": "2026-11-30T04:59:00.000Z",
-    "deadline": "2026-11-30T04:59:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "$80,000",
-    "prize_amount": 80000,
-    "prize_currency": "USD",
-    "prize_usd": 80000,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Artificial Intelligence (AI)",
-      "Python Development",
-      "Node.js",
-      "UI/UX Design",
-      "Workflow Automation",
-      "Python",
-      "API Development (REST)",
-      "Software Development Life Cycle (SDLC)"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Talentsec Technology (Hong Kong) Limited",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aba0d4d76e30_logo.jpg",
-    "registration_link": "https://unstop.com/hackathons/anna-ai-os-founding-builder-challenge-2026-talentsec-technology-hong-kong-limited-1762519",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "47bb1c51-37e9-4562-8ae3-d5c33c01ec72",
-    "title": "Santai Hackathon #1",
-    "description": "Santai Hackathon #1 on Luma.",
-    "start_date": "2026-11-30T05:00:00.000Z",
-    "end_date": "2026-12-09T04:59:00.000Z",
-    "deadline": "2026-11-30T05:00:00.000Z",
-    "mode": "in-person",
-    "location": "New York, United States",
-    "city": "New York",
-    "country": "United States",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": "Santai",
-    "image": "https://images.lumacdn.com/uploads/iq/4d69246c-608b-4591-8390-c5e8d87e65e5.png",
-    "registration_link": "https://luma.com/76s0u4sl",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Luma",
-    "sources": [
-      "Luma"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "e414019b-b3f5-465a-8ddf-ef8aabcb3e74",
-    "title": "ABHYUDAYA 2026",
-    "description": "RISE THROUGH INNOVATION",
-    "start_date": "2026-12-05T03:30:00.000Z",
-    "end_date": "2026-12-05T10:30:00.000Z",
-    "deadline": "2026-11-30T10:30:00.000Z",
-    "mode": "in-person",
-    "location": "Challakere Rural, India",
-    "city": "Challakere Rural",
-    "country": "India",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": null,
-    "image": "https://assets.devfolio.co/hackathons/92cc2d2e2fb34353962958ed0258c2ab/assets/logo/148.jpeg",
-    "registration_link": "https://abhyudaya.devfolio.co",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Devfolio",
-    "sources": [
-      "Devfolio"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
     "id": "999b8d2e-5bf4-456d-8dd5-9d0906f75dfd",
     "title": "HackKro CodeByte 2026",
     "description": "By HackKro on Unstop.",
@@ -994,18 +38,18 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
-    "id": "df059a04-4e19-48aa-8b8e-8d4a3b320d17",
-    "title": "Code Rush – 24 Hours Hackathon",
-    "description": "By GM University Davanagere on Unstop.",
-    "start_date": "2026-11-11T08:30:00.000Z",
-    "end_date": "2026-12-04T11:31:00.000Z",
-    "deadline": "2026-11-30T12:59:34.000Z",
+    "id": "d1e25f66-76c0-456f-8689-1b1745d8a939",
+    "title": "Hackignite 1.0 – 24 Hours National Level Hackathon",
+    "description": "By Jain College of Engineering & Technology, Hubballi on Unstop.",
+    "start_date": "2026-11-07T18:30:00.000Z",
+    "end_date": "2026-11-30T13:00:00.000Z",
+    "deadline": "2026-11-30T13:00:00.000Z",
     "mode": "in-person",
-    "location": "Davanagere, India",
-    "city": "Davanagere",
+    "location": "Hubballi, India",
+    "city": "Hubballi",
     "country": "India",
     "prize_pool": "Not listed",
     "prize_amount": null,
@@ -1014,17 +58,20 @@
     "ppo_possible": false,
     "hiring_signal": null,
     "themes": [
-      "Artificial Intelligence (AI)",
-      "Technical Skills",
+      "Mobile Application Development",
+      "JavaScript",
+      "HTML",
       "Problem Solving",
-      "Creativity",
-      "Teamwork and Collaboration"
+      "Teamwork and Collaboration",
+      "Debugging",
+      "CSS",
+      "JSON Web Tokens (JWT)"
     ],
-    "students": null,
+    "students": true,
     "global": null,
-    "organiser": "GM University Davanagere",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ae85da662bbc_ignitron_2k26_circuit_emblem.jpg",
-    "registration_link": "https://unstop.com/hackathons/code-rush-24-hours-hackathon-ignitron-2k26-gm-university-davanagere-1791410",
+    "organiser": "Jain College of Engineering & Technology, Hubballi",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6af0525a55786_whatsapp_image_2026-11-08_at_3_56_24_pm.jpeg",
+    "registration_link": "https://unstop.com/hackathons/hackignite-10-24-hours-national-level-hackathon-jain-college-of-engineering-technology-hubballi-1801378",
     "linkedin_post_link": null,
     "github_link": null,
     "status": "open",
@@ -1035,7 +82,48 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "c3602f83-6f9b-4f9a-8869-8d04f5fd236c",
+    "title": "Code Fort 2027",
+    "description": "By Chandigarh University (CU), Ajitgarh, Punjab on Unstop.",
+    "start_date": "2026-11-17T18:30:00.000Z",
+    "end_date": "2026-11-30T17:31:00.000Z",
+    "deadline": "2026-11-30T17:31:00.000Z",
+    "mode": "in-person",
+    "location": "Mohali, India",
+    "city": "Mohali",
+    "country": "India",
+    "prize_pool": "₹1,75,000",
+    "prize_amount": 175000,
+    "prize_currency": "INR",
+    "prize_usd": 2100,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "IoT Security",
+      "Network Security Implementation",
+      "Wireless Communication",
+      "IoT Protocols",
+      "Cybersecurity Frameworks"
+    ],
+    "students": null,
+    "global": null,
+    "organiser": "Chandigarh University (CU), Ajitgarh, Punjab",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6afe949bb3744_Screenshot_2023-12-13_at_12.37.47_PM.png",
+    "registration_link": "https://unstop.com/hackathons/code-fort-2027-chandigarh-university-cu-ajitgarh-punjab-1817736",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ba5c5fdb-f898-4cb8-83cc-fc050e7e3f95",
@@ -1070,48 +158,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
-    "id": "1ef5a63e-0dea-4e7a-8560-d6c2200398eb",
-    "title": "Ideathon: Idea to Prototyping Challenge",
-    "description": "By Indian Institute of Technology (IIT), Bombay on Unstop.",
-    "start_date": "2026-11-22T18:30:00.000Z",
+    "id": "756ad75f-8c6e-4082-857a-e5f33fa70158",
+    "title": "Founders' House Kolkata",
+    "description": "Build. Validate. Launch.",
+    "start_date": "2026-11-08T18:30:00.000Z",
     "end_date": "2026-11-30T18:29:00.000Z",
     "deadline": "2026-11-30T18:29:00.000Z",
     "mode": "in-person",
-    "location": "Mumbai, India",
-    "city": "Mumbai",
-    "country": "India",
+    "location": "Location not listed",
+    "city": null,
+    "country": null,
     "prize_pool": "Not listed",
     "prize_amount": null,
     "prize_currency": null,
     "prize_usd": null,
     "ppo_possible": false,
     "hiring_signal": null,
-    "themes": [
-      "Artificial Intelligence (AI)",
-      "Internet of Things (IoT)",
-      "Image Recognition",
-      "Predictive Analytics",
-      "Technical Presentations"
-    ],
+    "themes": [],
     "students": null,
     "global": null,
-    "organiser": "Indian Institute of Technology (IIT), Bombay",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b05e589697bf_",
-    "registration_link": "https://unstop.com/hackathons/ideathon-idea-to-prototyping-challenge-iit-bombay-1823841",
+    "organiser": null,
+    "image": "https://assets.devfolio.co/hackathons/cdf2af90c090403a9db2f0162a99b687/assets/logo/968.jpeg",
+    "registration_link": "https://founders-house-kolkata.devfolio.co",
     "linkedin_post_link": null,
     "github_link": null,
     "status": "open",
-    "source": "Unstop",
+    "source": "Devfolio",
     "sources": [
-      "Unstop"
+      "Devfolio"
     ],
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6f83b942-1b5f-4a7a-83ef-40f84c5617d6",
@@ -1152,7 +234,48 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "1ef5a63e-0dea-4e7a-8560-d6c2200398eb",
+    "title": "Ideathon: Idea to Prototyping Challenge",
+    "description": "By Indian Institute of Technology (IIT), Bombay on Unstop.",
+    "start_date": "2026-11-22T18:30:00.000Z",
+    "end_date": "2026-11-30T18:29:00.000Z",
+    "deadline": "2026-11-30T18:29:00.000Z",
+    "mode": "in-person",
+    "location": "Mumbai, India",
+    "city": "Mumbai",
+    "country": "India",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Artificial Intelligence (AI)",
+      "Internet of Things (IoT)",
+      "Image Recognition",
+      "Predictive Analytics",
+      "Technical Presentations"
+    ],
+    "students": null,
+    "global": null,
+    "organiser": "Indian Institute of Technology (IIT), Bombay",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b05e589697bf_",
+    "registration_link": "https://unstop.com/hackathons/ideathon-idea-to-prototyping-challenge-iit-bombay-1823841",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "edbd7dc2-cf4e-47d7-814d-53d697ee8705",
@@ -1196,7 +319,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c2cb8132-46fe-47a3-8c0f-f6edafbea2d8",
@@ -1237,50 +360,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "c5d27c4a-8557-496d-847b-5a4dd458ed45",
-    "title": "Capture The Flag (CTF)",
-    "description": "By GM University Davanagere on Unstop.",
-    "start_date": "2026-11-11T13:00:00.000Z",
-    "end_date": "2026-12-03T11:30:00.000Z",
-    "deadline": "2026-11-30T18:29:00.000Z",
-    "mode": "in-person",
-    "location": "Davanagere, India",
-    "city": "Davanagere",
-    "country": "India",
-    "prize_pool": "₹9,000",
-    "prize_amount": 9000,
-    "prize_currency": "INR",
-    "prize_usd": 108,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Digital Forensics",
-      "Web Application Security Testing",
-      "Reverse Engineering",
-      "Problem Solving",
-      "Critical Thinking",
-      "Linux",
-      "Linux Command Line"
-    ],
-    "students": true,
-    "global": null,
-    "organiser": "GM University Davanagere",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ae87b25aedad_ignitron_2k26_circuit_emblem.jpg",
-    "registration_link": "https://unstop.com/hackathons/capture-the-flag-ctf-ignitron-2k26-gm-university-davanagere-1791574",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "605d9756-d859-41c9-85ec-d07d9121991c",
@@ -1321,7 +401,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a2c9cc71-4c54-41ea-8506-b0a12d73f259",
@@ -1362,7 +442,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8574e109-aba2-4ee6-8732-f1669f9faf25",
@@ -1403,7 +483,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f8971bc5-3da0-48d8-8e60-7968a65125dd",
@@ -1447,7 +527,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "41c093dc-68cc-4630-8bf7-5c75aba764ce",
@@ -1488,7 +568,48 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "7e2ed3f9-0969-4ed5-8642-422adce7dbd0",
+    "title": "VYTRON'26 Hackathon",
+    "description": "By Droidecks on Unstop.",
+    "start_date": "2026-11-05T18:30:00.000Z",
+    "end_date": "2026-11-30T18:30:00.000Z",
+    "deadline": "2026-11-30T18:30:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "₹1,00,000",
+    "prize_amount": 100000,
+    "prize_currency": "INR",
+    "prize_usd": 1200,
+    "ppo_possible": true,
+    "hiring_signal": "internship",
+    "themes": [
+      "Problem Solving",
+      "Public Speaking and Presentation Skills",
+      "Technical Communication",
+      "Creativity",
+      "Teamwork and Collaboration"
+    ],
+    "students": null,
+    "global": null,
+    "organiser": "Droidecks",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aeb80e76959e_logo.png",
+    "registration_link": "https://unstop.com/hackathons/vytron26-droidecks-1786652",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a9f5dfa2-6a7a-4596-8858-e62b1608a5ea",
@@ -1532,14 +653,14 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4140a123-47c0-4c5b-894a-a85f6ed53ada",
     "title": "Hack Era 2.0",
     "description": "By Erazone on Unstop.",
     "start_date": "2026-10-17T18:30:00.000Z",
-    "end_date": "2026-11-30T18:31:00.000Z",
+    "end_date": "2026-12-10T18:29:00.000Z",
     "deadline": "2026-11-30T18:31:00.000Z",
     "mode": "online",
     "location": "Online",
@@ -1573,7 +694,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d96317da-9f6f-44f3-8633-b7cdf1e20cef",
@@ -1614,7 +735,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "946ead78-037d-4911-8ef1-21c9969f59a6",
@@ -1649,7 +770,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "12c0bffb-43a5-4be7-8bf1-81bd6c5ec5d8",
@@ -1686,7 +807,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c78200cd-7812-4029-80e0-528da3b5c448",
@@ -1721,7 +842,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fb91ebd2-aeb2-4448-83bf-340caf34db17",
@@ -1760,46 +881,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "c13f0ade-8005-42db-8052-841314226461",
-    "title": "CSC Winter Sparkathon",
-    "description": "Hosted by The Webb Schools CSC on Devpost.",
-    "start_date": "2026-10-29T12:00:00.000Z",
-    "end_date": "2026-11-30T23:59:00.000Z",
-    "deadline": "2026-11-30T23:59:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "$300",
-    "prize_amount": 300,
-    "prize_currency": "USD",
-    "prize_usd": 300,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Open Ended",
-      "Social Good"
-    ],
-    "students": null,
-    "global": true,
-    "organiser": "The Webb Schools CSC",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/557/957/datas/medium_square.png",
-    "registration_link": "https://csc-winter-sparkathon.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "dca29a90-b38e-4cbe-8a08-89fa775530f4",
@@ -1838,46 +920,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "ee42fb30-2238-41fa-86e3-a1942a7819c5",
-    "title": "IdeaLab Hacks",
-    "description": "Hosted by IdeaLab on Devpost.",
-    "start_date": "2026-11-04T12:00:00.000Z",
-    "end_date": "2026-11-30T23:59:00.000Z",
-    "deadline": "2026-11-30T23:59:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "USD",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Design",
-      "Open Ended"
-    ],
-    "students": null,
-    "global": true,
-    "organiser": "IdeaLab",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/096/datas/medium_square.png",
-    "registration_link": "https://idealab-hacks.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d37d8567-9122-4674-8057-d9177c77785e",
@@ -1916,7 +959,85 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "28035b7a-a210-4b79-886a-125d7a2361f0",
+    "title": "Creators AI Winter Challenge",
+    "description": "Hosted by Creators AI on Devpost.",
+    "start_date": "2026-11-19T12:00:00.000Z",
+    "end_date": "2026-11-30T23:59:00.000Z",
+    "deadline": "2026-11-30T23:59:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": "USD",
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Enterprise",
+      "Fintech",
+      "Productivity"
+    ],
+    "students": null,
+    "global": true,
+    "organiser": "Creators AI ",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/966/592/datas/medium_square.png",
+    "registration_link": "https://creators-ai-winter-challenge.devpost.com/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Devpost",
+    "sources": [
+      "Devpost"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "ee42fb30-2238-41fa-86e3-a1942a7819c5",
+    "title": "IdeaLab Hacks",
+    "description": "Hosted by IdeaLab on Devpost.",
+    "start_date": "2026-11-04T12:00:00.000Z",
+    "end_date": "2026-11-30T23:59:00.000Z",
+    "deadline": "2026-11-30T23:59:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": "USD",
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Beginner Friendly",
+      "Design",
+      "Open Ended"
+    ],
+    "students": null,
+    "global": true,
+    "organiser": "IdeaLab",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/825/096/datas/medium_square.png",
+    "registration_link": "https://idealab-hacks.devpost.com/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Devpost",
+    "sources": [
+      "Devpost"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b12dab39-508c-4a97-8c5f-4f4556e16f2b",
@@ -1955,7 +1076,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "658d8309-f5f9-4c07-814c-a86c7f3bc3d8",
@@ -1994,7 +1115,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "36a029c8-fc80-44bf-8cf4-59336f6282fe",
@@ -2033,7 +1154,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b0eee6d8-fbca-4643-84c3-305a7de8306a",
@@ -2072,7 +1193,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "adb352e7-301a-4dae-8f18-5745d67107e3",
@@ -2116,7 +1237,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c9a2678d-4cb7-485f-8448-26035affada3",
@@ -2151,7 +1272,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "05815609-3a2c-4138-8dab-c4b8928f7d47",
@@ -2192,7 +1313,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4f906cf1-4ea0-4c03-85a3-e1c7a7b9148e",
@@ -2231,7 +1352,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b14fcf8f-8092-4e90-87aa-0574afe29931",
@@ -2270,7 +1391,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ca67257e-5f3c-4df4-882a-591b7a2de1d7",
@@ -2309,7 +1430,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "55143bbc-ad36-49df-8d59-3ea352e96657",
@@ -2348,7 +1469,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "55dd01af-a754-4611-890d-082c1edce236",
@@ -2389,7 +1510,48 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "df059a04-4e19-48aa-8b8e-8d4a3b320d17",
+    "title": "Code Rush – 24 Hours Hackathon",
+    "description": "By GM University Davanagere on Unstop.",
+    "start_date": "2026-11-11T08:30:00.000Z",
+    "end_date": "2026-12-04T11:31:00.000Z",
+    "deadline": "2026-12-02T08:30:34.000Z",
+    "mode": "in-person",
+    "location": "Davanagere, India",
+    "city": "Davanagere",
+    "country": "India",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Artificial Intelligence (AI)",
+      "Technical Skills",
+      "Problem Solving",
+      "Creativity",
+      "Teamwork and Collaboration"
+    ],
+    "students": null,
+    "global": null,
+    "organiser": "GM University Davanagere",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ae85da662bbc_ignitron_2k26_circuit_emblem.jpg",
+    "registration_link": "https://unstop.com/hackathons/code-rush-24-hours-hackathon-ignitron-2k26-gm-university-davanagere-1791410",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a891b2ed-e84f-420c-86b0-4b610aaba143",
@@ -2424,7 +1586,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e1eb29be-5bdf-4644-8a1f-c778e192cd14",
@@ -2467,7 +1629,50 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "c5d27c4a-8557-496d-847b-5a4dd458ed45",
+    "title": "Capture The Flag (CTF)",
+    "description": "By GM University Davanagere on Unstop.",
+    "start_date": "2026-11-11T13:00:00.000Z",
+    "end_date": "2026-12-03T11:30:00.000Z",
+    "deadline": "2026-12-02T12:59:00.000Z",
+    "mode": "in-person",
+    "location": "Davanagere, India",
+    "city": "Davanagere",
+    "country": "India",
+    "prize_pool": "₹9,000",
+    "prize_amount": 9000,
+    "prize_currency": "INR",
+    "prize_usd": 108,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Digital Forensics",
+      "Web Application Security Testing",
+      "Reverse Engineering",
+      "Problem Solving",
+      "Critical Thinking",
+      "Linux",
+      "Linux Command Line"
+    ],
+    "students": true,
+    "global": null,
+    "organiser": "GM University Davanagere",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6ae87b25aedad_ignitron_2k26_circuit_emblem.jpg",
+    "registration_link": "https://unstop.com/hackathons/capture-the-flag-ctf-ignitron-2k26-gm-university-davanagere-1791574",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0be2b5c7-ab43-4d74-8c26-4ccac88a5462",
@@ -2511,7 +1716,48 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "cfa2cdd9-b934-4d7c-8572-84abb509acea",
+    "title": "Shaastra Programming Contest 2027",
+    "description": "By Indian Institute of Technology (IIT), Madras on Unstop.",
+    "start_date": "2026-11-02T13:00:00.000Z",
+    "end_date": "2027-01-04T06:31:00.000Z",
+    "deadline": "2026-12-02T14:30:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Data Structures and Algorithms",
+      "Problem Solving",
+      "Critical Thinking",
+      "C++ Programming Language",
+      "Python"
+    ],
+    "students": true,
+    "global": true,
+    "organiser": "Indian Institute of Technology (IIT), Madras",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef32e73023a_shaastra_2027_dice_logo.png",
+    "registration_link": "https://unstop.com/hackathons/shaastra-programming-contest-2027-iit-madras-1782685",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-29T07:51:31.377Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f8e605f0-d632-464d-8bd7-9093d36be285",
@@ -2549,7 +1795,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "e414019b-b3f5-465a-8ddf-ef8aabcb3e74",
+    "title": "ABHYUDAYA 2026",
+    "description": "RISE THROUGH INNOVATION",
+    "start_date": "2026-12-05T03:30:00.000Z",
+    "end_date": "2026-12-05T10:30:00.000Z",
+    "deadline": "2026-12-02T18:29:00.000Z",
+    "mode": "in-person",
+    "location": "Challakere Rural, India",
+    "city": "Challakere Rural",
+    "country": "India",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": null,
+    "image": "https://assets.devfolio.co/hackathons/92cc2d2e2fb34353962958ed0258c2ab/assets/logo/148.jpeg",
+    "registration_link": "https://abhyudaya.devfolio.co",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Devfolio",
+    "sources": [
+      "Devfolio"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-24T10:19:08.068Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c496ad32-135d-4ceb-8ff4-4e3d257fd7aa",
@@ -2590,7 +1871,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "7f56d0e1-79ca-402b-8c92-63710c4a29f0",
@@ -2631,7 +1912,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "33567649-9ce8-4b60-8d30-4fce1097582a",
@@ -2672,7 +1953,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e9200ce4-ed10-4f97-879a-48197b732801",
@@ -2711,7 +1992,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3a36feb7-6b1f-4843-8372-165731b38b0e",
@@ -2755,48 +2036,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "cfa2cdd9-b934-4d7c-8572-84abb509acea",
-    "title": "Shaastra Programming Contest 2027",
-    "description": "By Indian Institute of Technology (IIT), Madras on Unstop.",
-    "start_date": "2026-11-02T13:00:00.000Z",
-    "end_date": "2027-01-04T06:31:00.000Z",
-    "deadline": "2026-12-03T13:00:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Data Structures and Algorithms",
-      "Problem Solving",
-      "Critical Thinking",
-      "C++ Programming Language",
-      "Python"
-    ],
-    "students": true,
-    "global": true,
-    "organiser": "Indian Institute of Technology (IIT), Madras",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6aef32e73023a_shaastra_2027_dice_logo.png",
-    "registration_link": "https://unstop.com/hackathons/shaastra-programming-contest-2027-iit-madras-1782685",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "dd71a771-bd09-425f-885c-9123865b8dab",
@@ -2816,19 +2056,17 @@
     "ppo_possible": true,
     "hiring_signal": "pre-placement offer",
     "themes": [
-      "Technical Skills",
-      "Teamwork and Collaboration",
-      "Problem Solving",
-      "Project Management",
-      "Communication Skills",
       "Artificial Intelligence (AI)",
       "Innovation Management",
-      "JavaScript"
+      "JavaScript",
+      "Program Design",
+      "Backend development",
+      "API Development (REST)"
     ],
     "students": true,
     "global": true,
     "organiser": "HackWithPune",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0803af5a88c_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0be74b71cdb_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
     "registration_link": "https://unstop.com/hackathons/codeelitepune-hack-with-pune-hackwithpune-1794522",
     "linkedin_post_link": null,
     "github_link": null,
@@ -2840,7 +2078,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "235f20d6-49a1-447e-8dc4-1161f5b9bb72",
@@ -2880,7 +2118,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d0837d33-3722-43c7-84cd-bd42b056df03",
@@ -2921,7 +2159,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0b3c3ab7-7bca-4f76-8736-91a718dd3f19",
@@ -2963,7 +2201,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e34987e0-f5f5-4d6f-875d-d82e4ff54c4a",
@@ -3004,7 +2242,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "476b7f4d-becc-493c-8f79-316a0e740be4",
@@ -3039,7 +2277,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bce06d1b-2ecd-412e-8c43-6d16a339682e",
@@ -3074,7 +2312,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "945de63e-f378-41d2-870d-4db992daadb4",
@@ -3111,7 +2349,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c763b779-4332-4443-83d6-803a5e3dcd2e",
@@ -3152,7 +2390,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5933eb83-0c9e-4e16-8ab2-399fdd3b943e",
@@ -3194,7 +2432,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "30defb82-e2a3-42b8-8dd6-9f9e6d155431",
@@ -3229,42 +2467,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "6e4e59ae-8e38-489f-804d-dd3378510dfb",
-    "title": "Commit Athens 2: a free evening hackathon",
-    "description": "Commit Athens 2: a free evening hackathon on Luma.",
-    "start_date": "2026-12-04T15:30:00.000Z",
-    "end_date": "2026-12-04T20:30:00.000Z",
-    "deadline": "2026-12-04T15:30:00.000Z",
-    "mode": "in-person",
-    "location": "Athina, Greece",
-    "city": "Athina",
-    "country": "Greece",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": "Commit Athens",
-    "image": "https://images.lumacdn.com/uploads/yx/9d0b9065-597e-422b-9f24-ead69e035cfa.png",
-    "registration_link": "https://luma.com/a2wqs1l3",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Luma",
-    "sources": [
-      "Luma"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b12a6b47-fd9e-41cd-858f-ebf8f9905d1e",
@@ -3299,7 +2502,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "95df17bc-1609-44e4-858e-2b37abd58e0b",
@@ -3334,7 +2537,48 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "1c0888a6-2a4a-4149-84cc-04aacc93a760",
+    "title": "Infriqa Design. Build. Operate. Challenge",
+    "description": "By Infriqa on Unstop.",
+    "start_date": "2026-11-25T18:30:00.000Z",
+    "end_date": "2026-12-19T18:30:00.000Z",
+    "deadline": "2026-12-04T18:30:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "₹5,000",
+    "prize_amount": 5000,
+    "prize_currency": "INR",
+    "prize_usd": 60,
+    "ppo_possible": true,
+    "hiring_signal": "interviews",
+    "themes": [
+      "Artificial Intelligence (AI)",
+      "Cloud Architecture",
+      "Backend development",
+      "CI/CD",
+      "System Monitoring and Alerting"
+    ],
+    "students": null,
+    "global": null,
+    "organiser": "Infriqa",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0c6727d04b5_organisation_image-ZOX4WInmms1742705312JOFwHEhEBn.png",
+    "registration_link": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-28T08:19:44.013Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4b37f869-7aae-4643-8c82-d00b1fbfd031",
@@ -3375,7 +2619,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c6d68127-10f5-4afc-8d68-b270e1938b05",
@@ -3410,7 +2654,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ccd0a017-34c5-4f43-8bfb-5aa65092047e",
@@ -3454,7 +2698,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4262e61f-46ec-432e-8847-5932dec8fa1c",
@@ -3491,7 +2735,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "32f27fdd-4fca-431a-8e5e-c1e4a0d0ce5a",
@@ -3530,7 +2774,46 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "6eb1754f-464b-479f-8cd9-6aa8ec7f9bbd",
+    "title": "STEM2Connect AI Hackathon",
+    "description": "Hosted by STEM2Connect on Devpost.",
+    "start_date": "2026-10-17T12:00:00.000Z",
+    "end_date": "2026-12-04T23:59:00.000Z",
+    "deadline": "2026-12-04T23:59:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": "USD",
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Web"
+    ],
+    "students": null,
+    "global": true,
+    "organiser": "STEM2Connect",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/600/935/datas/medium_square.png",
+    "registration_link": "https://stem2connect-online-hackathon.devpost.com/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Devpost",
+    "sources": [
+      "Devpost"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ef5141a3-7381-450e-8ffb-971a60471680",
@@ -3568,7 +2851,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2150d1d1-1e94-4fe5-8bfd-85c616da8e74",
@@ -3607,7 +2890,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9e78ef29-8842-4128-81f6-5e5fe870a22e",
@@ -3642,15 +2925,50 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "b317f424-760a-49d6-86ad-3a8da5ec3408",
+    "title": "Berkeley AI Builders Hackathon",
+    "description": "Berkeley AI Builders Hackathon on Luma.",
+    "start_date": "2026-12-05T02:00:00.000Z",
+    "end_date": "2026-12-05T05:00:00.000Z",
+    "deadline": "2026-12-05T02:00:00.000Z",
+    "mode": "in-person",
+    "location": "Berkeley, United States",
+    "city": "Berkeley",
+    "country": "United States",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": "BCSSA Career Development",
+    "image": "https://images.lumacdn.com/uploads/y1/61e1e771-73b6-421c-9faa-ecfadc6c3669.png",
+    "registration_link": "https://luma.com/i3znxqrs",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Luma",
+    "sources": [
+      "Luma"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a9f9fb0c-b7b0-4d94-86c3-c6c002148862",
     "title": "Codex Community Hackathon – Suwon",
     "description": "Codex Community Hackathon – Suwon on Luma.",
-    "start_date": "2026-12-05T03:00:00.000Z",
+    "start_date": "2026-12-05T03:30:00.000Z",
     "end_date": "2026-12-05T10:00:00.000Z",
-    "deadline": "2026-12-05T03:00:00.000Z",
+    "deadline": "2026-12-05T03:30:00.000Z",
     "mode": "in-person",
     "location": "Suwon, South Korea",
     "city": "Suwon",
@@ -3677,7 +2995,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "61b6e436-aecd-4c2e-82cc-05eafef402a5",
@@ -3712,7 +3030,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "92b33769-f17c-4127-8d22-9f0f5c6834ef",
+    "title": "Year-End Buildathon and Hangout",
+    "description": "Year-End Buildathon and Hangout on Luma.",
+    "start_date": "2026-12-05T05:00:00.000Z",
+    "end_date": "2026-12-05T11:00:00.000Z",
+    "deadline": "2026-12-05T05:00:00.000Z",
+    "mode": "in-person",
+    "location": "Quezon City, Philippines",
+    "city": "Quezon City",
+    "country": "Philippines",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": "Personal",
+    "image": "https://images.lumacdn.com/uploads/c5/d3d574c8-3d5b-4b03-abff-cfe4c76d929d.png",
+    "registration_link": "https://luma.com/99873b8q",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Luma",
+    "sources": [
+      "Luma"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "499fde12-f672-4f9c-8745-5323c56da987",
@@ -3747,7 +3100,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e9cbee21-6885-49ba-85c6-12d3370caddc",
@@ -3782,7 +3135,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bab8e3ec-6120-4c85-8cf5-ded275d3d3fe",
@@ -3823,7 +3176,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "9993200c-2f9d-46dd-8238-125fff8415ad",
+    "title": "CrabHacks 2026",
+    "description": "CrabHacks 2026 on Luma.",
+    "start_date": "2026-12-05T14:00:00.000Z",
+    "end_date": "2026-12-06T02:00:00.000Z",
+    "deadline": "2026-12-05T14:00:00.000Z",
+    "mode": "in-person",
+    "location": "Bethesda, United States",
+    "city": "Bethesda",
+    "country": "United States",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": "Personal",
+    "image": "https://images.lumacdn.com/event-covers/fw/b07221c8-1fa2-47a9-8dc4-4770e5dbef89.jpg",
+    "registration_link": "https://luma.com/8frccuga",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Luma",
+    "sources": [
+      "Luma"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b99824e8-c12e-4043-831f-9671d200c7b9",
@@ -3858,7 +3246,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d6971754-dcca-4290-8a91-3a4933e3a754",
@@ -3893,7 +3281,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e6317a76-7ccc-4d2b-8cdc-3b60ad33c0f4",
@@ -3937,7 +3325,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "90b49aa9-9fae-4ee5-8cd3-89430abd9dea",
@@ -3972,7 +3360,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fbfaef92-1ebf-4dee-8be6-20a23bd0739a",
@@ -4013,7 +3401,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c47edd09-9bdd-4073-8670-c3a35dc5f34e",
@@ -4054,7 +3442,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9b270371-4efa-45bd-8b40-c9a0e718c162",
@@ -4096,7 +3484,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8e835424-6cd3-4a9d-863f-776fe5e41601",
@@ -4125,7 +3513,7 @@
     "registration_link": "https://artificiathon-2026.devpost.com/",
     "linkedin_post_link": null,
     "github_link": null,
-    "status": "upcoming",
+    "status": "open",
     "source": "Devpost",
     "sources": [
       "Devpost"
@@ -4133,7 +3521,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "173c5b18-ec59-4231-8b30-a930a0dd5435",
@@ -4174,7 +3562,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2bc86cc1-911a-4efe-850d-6f72ba92f25c",
@@ -4216,7 +3604,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b8f0ee3c-7fdf-4304-8404-a621cc861b39",
@@ -4257,7 +3645,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "7fbd4427-72d4-45c2-87eb-a354ff472d51",
@@ -4299,7 +3687,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4f4b02a5-c12b-46c4-8a82-ed8422720430",
@@ -4340,7 +3728,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d4ac20d2-8a14-44da-8d9a-ceb2f268f12a",
@@ -4384,7 +3772,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fdf81ff5-6080-4c27-878f-035011626c63",
@@ -4415,7 +3803,7 @@
     "registration_link": "https://kaya-ai-grand-challenge.devpost.com/",
     "linkedin_post_link": null,
     "github_link": null,
-    "status": "upcoming",
+    "status": "open",
     "source": "Devpost",
     "sources": [
       "Devpost"
@@ -4423,7 +3811,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "24e66e8c-a90e-4fc1-8d9c-c3981d90d1ae",
@@ -4460,7 +3848,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "defe0c3a-1bd6-473e-88c9-7159f15df5b5",
@@ -4499,7 +3887,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8dc9c32f-4083-4498-8fda-95fbf5db853c",
@@ -4540,7 +3928,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "97e0e311-b5bb-4e3c-8853-4ccdf0bac8f6",
@@ -4575,7 +3963,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "045038e3-93ef-4c09-8046-25312cf7fd2e",
@@ -4616,7 +4004,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0adef41f-ec65-4fb9-80ea-ac52fbc38ca1",
@@ -4657,7 +4045,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c5a8fa3f-f853-460d-828f-7373a96a3352",
@@ -4698,7 +4086,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f6cbe4d4-ce69-44ef-8e3c-657b531951bc",
@@ -4739,7 +4127,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "28d5ab59-e4f3-4086-8609-06041a339b89",
@@ -4780,7 +4168,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "78356e66-1eed-4d2f-87cd-7124856358bc",
@@ -4821,7 +4209,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "51e46229-514c-4cda-8314-676502e2285d",
@@ -4862,7 +4250,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1adfdce2-e201-4c6d-8fc6-0078b58a4aa1",
@@ -4897,7 +4285,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "414101a5-25e8-4981-898d-ff014e5c1338",
@@ -4936,7 +4324,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9fa4d8c9-1625-4e85-88eb-9d9d5458297e",
@@ -4975,7 +4363,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f2fc0ad2-10ae-439c-8f13-5508b3330078",
@@ -5014,7 +4402,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8b6ce475-4c3f-4d2a-8416-22825b2cd155",
@@ -5053,7 +4441,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8b7e09a9-b9d9-4475-8a31-4e924da949e6",
@@ -5092,7 +4480,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2f640db5-139a-49d9-8711-d541d68ccc4f",
@@ -5131,7 +4519,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "63bd1d53-179b-47c6-8487-1c8117eee75c",
@@ -5175,7 +4563,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "583c65a9-3341-4d57-8c37-beb0aa2acd19",
@@ -5217,7 +4605,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "53784634-0fdb-4bc7-8efa-5b10b18f353b",
@@ -5252,7 +4640,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0773cca4-ba2b-4c03-88b6-420fff4f8247",
@@ -5290,7 +4678,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "78e0ce9e-debc-4050-8492-cb199125f800",
@@ -5325,7 +4713,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "76e8958b-3ed9-45b0-8429-5cd0158443ad",
@@ -5362,48 +4750,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "1c0888a6-2a4a-4149-84cc-04aacc93a760",
-    "title": "Infriqa Design. Build. Operate. Challenge",
-    "description": "By Infriqa on Unstop.",
-    "start_date": "2026-11-25T18:30:00.000Z",
-    "end_date": "2026-12-11T15:58:00.000Z",
-    "deadline": "2026-12-09T18:30:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "₹5,000",
-    "prize_amount": 5000,
-    "prize_currency": "INR",
-    "prize_usd": 60,
-    "ppo_possible": true,
-    "hiring_signal": "interviews",
-    "themes": [
-      "Artificial Intelligence (AI)",
-      "Cloud Architecture",
-      "Backend development",
-      "CI/CD",
-      "System Monitoring and Alerting"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "Infriqa",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b09775dd66f6_organisation_image-ZOX4WInmms1742705312JOFwHEhEBn.png",
-    "registration_link": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "open",
-    "source": "Unstop",
-    "sources": [
-      "Unstop"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "06a474b1-5eb5-4048-829e-e29beb0c2d90",
@@ -5444,7 +4791,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3c9c301f-7f7a-4317-80e9-d0677d203b84",
@@ -5487,7 +4834,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "58e84027-aff4-4a58-85b9-98b0bd61ed3d",
@@ -5526,7 +4873,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "675c2b68-c932-4f23-8318-b45f203efe6c",
@@ -5565,7 +4912,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9edac699-922f-4729-8fe6-6889ee539811",
@@ -5602,7 +4949,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d8e6b2dc-f132-45f4-8a5e-2e316828af38",
@@ -5644,7 +4991,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "713e3079-9eac-4db6-8030-e19e2df792a8",
@@ -5685,7 +5032,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b7d202ef-8350-41cb-82a1-c81ce66212c7",
@@ -5720,7 +5067,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c8b117de-b893-4d7d-8943-3c461a3806a6",
@@ -5755,7 +5102,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6614c0c5-ec53-4a8a-8865-c02fe677aecd",
@@ -5790,7 +5137,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "cbed6b56-c751-48c9-8143-ef47fc5b919f",
@@ -5825,7 +5172,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ac3e9fe0-5e6f-4004-8658-e87ed3b7dca5",
@@ -5860,7 +5207,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5acd7ab8-726e-45b1-8d51-78d8fbffe0ef",
@@ -5895,7 +5242,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "154741b7-309d-4f0c-85f1-9931ff8fa8e2",
@@ -5936,7 +5283,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "13ce34dd-09fb-4648-84a3-af313a3a4978",
@@ -5975,7 +5322,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e83c4ca0-8952-4704-8d57-3841544c2e02",
@@ -6016,7 +5363,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f56b247e-5044-4316-89dc-6f6f03928899",
@@ -6057,7 +5404,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e175d362-8905-452a-82bd-29348735f3be",
@@ -6100,7 +5447,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0149abd3-0d38-4c24-8abf-469aae13e4b0",
@@ -6141,7 +5488,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "44425853-d7b9-4e1f-8697-cbefc952d3bb",
@@ -6182,7 +5529,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4664642a-5614-47b1-8e36-079f4bd6849a",
@@ -6223,7 +5570,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1591f369-9a45-4c34-8de5-d228fe6f2135",
@@ -6267,7 +5614,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1ffd8cd8-c131-450a-8cc1-e22dc00c3f2e",
@@ -6306,7 +5653,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e8339660-5239-4fcb-8905-13c91c6d5bf5",
@@ -6344,7 +5691,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b30fb3c9-d4ab-4d1a-840c-a3c1a4376461",
@@ -6382,7 +5729,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e5798307-da13-4eab-89e5-07e1d1cdb1e4",
@@ -6420,7 +5767,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "920b8bb6-ce17-479e-8338-42540cc10b3b",
@@ -6455,7 +5802,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "35db6214-013b-4694-8890-7571f037e0f7",
@@ -6490,7 +5837,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "57d71fc7-5b62-4e80-87e7-a91f4b2fb87b",
@@ -6525,7 +5872,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "b14ea636-385b-4386-8bf6-a66accb019f5",
+    "title": "MKIK AI Hackathon",
+    "description": "MKIK AI Hackathon on Luma.",
+    "start_date": "2026-12-11T17:00:00.000Z",
+    "end_date": "2026-12-11T21:00:00.000Z",
+    "deadline": "2026-12-11T17:00:00.000Z",
+    "mode": "in-person",
+    "location": "Budapest, Hungary",
+    "city": "Budapest",
+    "country": "Hungary",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": "Personal",
+    "image": "https://images.lumacdn.com/uploads/vm/1d264f19-b08d-4947-aba1-7fbe15e1647e.png",
+    "registration_link": "https://luma.com/qyboekrc",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Luma",
+    "sources": [
+      "Luma"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "503e30e3-3b68-4a73-8e22-93bb07aa74c2",
@@ -6566,7 +5948,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "188645cd-5e7a-42e9-8ae6-92d93039f6d2",
@@ -6607,7 +5989,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ab840a3e-7f57-44b0-843b-eb0b29eb7e7f",
@@ -6648,7 +6030,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "176bb890-8c5a-4eca-8851-8e1fd6331fb7",
@@ -6689,7 +6071,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "7d2e1dff-835a-4e48-8f5b-5cafc91fd672",
@@ -6730,7 +6112,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0939117d-050f-4ae8-8025-b7d2f1a3aafb",
@@ -6771,7 +6153,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "81c01444-20bc-4444-886e-605f8c1b3f35",
@@ -6806,7 +6188,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c5aee275-c851-4a6a-8578-cb0af133369d",
@@ -6845,7 +6227,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0f8e4b9a-4f3b-4fe1-8fae-52f9980fc056",
@@ -6884,7 +6266,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ca4bf60e-333a-4ade-851c-f342970d4b7b",
@@ -6923,7 +6305,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2201ccd4-27c3-4768-89ea-3e0bb5e04b2b",
@@ -6958,7 +6340,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "93a13fe3-055b-41e5-8bf7-7fc1658c48ec",
@@ -6993,7 +6375,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "c51ef49e-2cf1-4342-87d6-461b68d1253b",
+    "title": "TU Berlin Machine Learning Hackathon",
+    "description": "TU Berlin Machine Learning Hackathon on Luma.",
+    "start_date": "2026-12-12T11:30:00.000Z",
+    "end_date": "2026-12-12T20:00:00.000Z",
+    "deadline": "2026-12-12T11:30:00.000Z",
+    "mode": "in-person",
+    "location": "Berlin, Germany",
+    "city": "Berlin",
+    "country": "Germany",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": "Personal",
+    "image": "https://images.lumacdn.com/uploads/ck/af715a06-b00c-43b3-a86e-5ef12c694187.png",
+    "registration_link": "https://luma.com/vjpy6vb2",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Luma",
+    "sources": [
+      "Luma"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ec2cd05a-9e1b-4bc0-8c75-e517a94a7cee",
@@ -7028,7 +6445,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6a3c37ec-519d-4dea-85db-ce7ca4ba5382",
@@ -7069,7 +6486,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6176e055-e02a-4607-8cea-c4cce92c2227",
@@ -7110,7 +6527,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6c3f9ae9-3c3c-4232-8a38-5b160b30f685",
@@ -7151,7 +6568,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "37f0b47c-bd59-493c-8562-8e5d52b4d884",
@@ -7186,46 +6603,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "355fc09d-b251-463c-8a40-56a09173d315",
-    "title": "BUILD 4 ALL",
-    "description": "Hosted by CS4ALL on Devpost.",
-    "start_date": "2026-12-05T12:00:00.000Z",
-    "end_date": "2026-12-12T23:59:00.000Z",
-    "deadline": "2026-12-12T23:59:00.000Z",
-    "mode": "online",
-    "location": "Online",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "USD",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Education",
-      "Machine Learning/AI"
-    ],
-    "students": null,
-    "global": true,
-    "organiser": "CS4ALL",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/271/datas/medium_square.jpg",
-    "registration_link": "https://build4all.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9a7278ac-264b-4d02-8df1-dd7d0dd65f82",
@@ -7264,7 +6642,46 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "355fc09d-b251-463c-8a40-56a09173d315",
+    "title": "BUILD 4 ALL",
+    "description": "Hosted by CS4ALL on Devpost.",
+    "start_date": "2026-12-05T12:00:00.000Z",
+    "end_date": "2026-12-12T23:59:00.000Z",
+    "deadline": "2026-12-12T23:59:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": "USD",
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Beginner Friendly",
+      "Education",
+      "Machine Learning/AI"
+    ],
+    "students": null,
+    "global": true,
+    "organiser": "CS4ALL",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/631/271/datas/medium_square.jpg",
+    "registration_link": "https://build4all.devpost.com/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Devpost",
+    "sources": [
+      "Devpost"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5bf968a3-3828-46bb-802b-904c803383d8",
@@ -7306,7 +6723,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ec8a61b1-5bf0-4d66-827a-602a42b26fbf",
@@ -7341,7 +6758,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9fc9efa0-6cea-4490-8eef-98b4f8009be1",
@@ -7376,7 +6793,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "76ad4567-da86-49fa-87d3-dbf04cb1e854",
@@ -7420,7 +6837,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fcfdd3a4-f0af-4591-8cbc-92c40360dd85",
@@ -7461,7 +6878,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "34bbd5aa-af12-4069-8723-068036ff8667",
@@ -7500,7 +6917,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "40dedf39-464a-4fd7-8725-abaf8e6fecbf",
@@ -7539,7 +6956,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "cfde9615-0a1a-41f9-846a-133a9f5f9482",
@@ -7580,7 +6997,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5b1040ee-07c0-4685-8040-8c08aaf9da0c",
@@ -7623,7 +7040,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ac7e13fe-3df1-4e04-8bf9-e7c331cddfab",
@@ -7664,7 +7081,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d6399fdf-998b-448a-8cdf-efe85d565525",
@@ -7705,7 +7122,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bc1c97a9-d47f-48cd-89b0-142fffa8ac89",
@@ -7740,7 +7157,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "60b8b0f6-e5b2-45f4-856c-50b5126b02d6",
@@ -7784,7 +7201,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3d7e594f-161c-40fb-800a-a02508c1cd2c",
@@ -7828,7 +7245,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "93e4a15b-9036-4c6c-8e6c-af46895f4931",
@@ -7869,7 +7286,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a8787a95-92b2-4421-8666-9a88ab75dd5b",
@@ -7910,7 +7327,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2f2987c7-7862-49dd-832a-e64b334ae665",
@@ -7954,7 +7371,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ed7dfc70-cc48-45cf-8681-190841a33b65",
@@ -7997,7 +7414,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "37756df6-b808-4de1-8727-1dba110f3a6f",
@@ -8032,7 +7449,50 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "96ea534c-a5a1-4bd5-83cf-54a5e35e6eed",
+    "title": "Unscripted '26",
+    "description": "By Vellore Institute of Technology (VIT), Chennai on Unstop.",
+    "start_date": "2026-11-21T18:30:00.000Z",
+    "end_date": "2026-12-15T17:40:55.000Z",
+    "deadline": "2026-12-15T17:40:55.000Z",
+    "mode": "in-person",
+    "location": "Chennai, India",
+    "city": "Chennai",
+    "country": "India",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Healthcare Industry Knowledge",
+      "Problem Solving",
+      "Public Speaking and Presentation Skills",
+      "Artificial Intelligence (AI)",
+      "Machine Learning Concepts",
+      "Data Analysis Tools",
+      "Critical Thinking"
+    ],
+    "students": true,
+    "global": null,
+    "organiser": "Vellore Institute of Technology (VIT), Chennai",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c64fe173ce_neon_miami_sunset_unscripted.jpg",
+    "registration_link": "https://unstop.com/hackathons/fourth-wall27-vellore-institute-of-technology-vit-chennai-1823779",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Unstop",
+    "sources": [
+      "Unstop"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "7b5d1858-27dd-41f3-88cf-949aa083a9b3",
@@ -8067,7 +7527,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "12f42f56-0dd9-4ee6-8b1d-d0df5cd37959",
@@ -8102,7 +7562,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "75edc6fc-3ce8-4fd2-8c39-9ee2c3c0da31",
@@ -8145,7 +7605,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5117bace-b3d6-428f-831a-91dd0486bc21",
@@ -8186,7 +7646,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b8b4d2a2-a892-4f5c-8497-6068c833c654",
@@ -8225,7 +7685,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f94f1235-6c5f-4732-812b-9a2867913038",
@@ -8264,7 +7724,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "44c24bcf-4aa6-4be1-886f-a3896be8a9f1",
@@ -8304,7 +7764,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "cc31f183-97eb-4b14-8883-fe6d45a209f8",
@@ -8345,7 +7805,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "16dc21eb-9207-4688-85bc-6432838aa135",
@@ -8386,7 +7846,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9cfc5464-9881-4880-8964-f085f32e6321",
@@ -8421,7 +7881,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5368964f-e4e8-47f4-82d8-f8e9b6039c50",
@@ -8462,7 +7922,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c31d0a61-63d4-463b-852e-8ea7e7ab4d28",
@@ -8503,7 +7963,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1154718a-202f-4496-8b9c-c60897a8f15e",
@@ -8542,7 +8002,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "db2e1e4c-b699-452e-8c9b-78192661d8d9",
@@ -8577,7 +8037,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "00861d58-312a-4a0e-83f1-a9bcfb5be1b3",
@@ -8618,7 +8078,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8ae79c61-7f7d-4dd6-8d2d-f8a92b920a46",
@@ -8657,7 +8117,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "308c506c-d6c8-4f3e-8bc3-d619e0c19745",
@@ -8688,7 +8148,7 @@
     "registration_link": "https://innovate-for-impact-32265.devpost.com/",
     "linkedin_post_link": null,
     "github_link": null,
-    "status": "upcoming",
+    "status": "open",
     "source": "Devpost",
     "sources": [
       "Devpost"
@@ -8696,7 +8156,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c110be03-17c6-4573-8e4e-ae03c0b9e4b2",
@@ -8735,7 +8195,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "03260599-e45e-4be8-8b48-b60dc8a3bb44",
@@ -8774,7 +8234,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4c857b99-5321-42cf-89e3-7ed500dc84ec",
@@ -8809,7 +8269,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "67a886ed-46d7-4bd7-8a3a-5b84159ceaf7",
@@ -8850,7 +8310,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3d03d0a3-4551-458a-89ab-12271c6eb1e2",
@@ -8891,7 +8351,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6f2903ef-0212-411f-8a1a-c87b816dd645",
@@ -8932,7 +8392,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "cd6ddc9a-a988-477f-8a34-902db12f76b9",
@@ -8973,7 +8433,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4be029d1-7184-424d-86d4-3355fb143bde",
@@ -9012,7 +8472,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a600318b-67e4-4db2-8340-446411c91a48",
@@ -9051,7 +8511,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fcee22bc-f2aa-41eb-8423-e4b6721a71a5",
@@ -9090,7 +8550,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9f5446cf-05b6-458a-8851-08eee9c1515e",
@@ -9128,7 +8588,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "56031959-c63a-4328-8d69-639116e6837f",
@@ -9169,7 +8629,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b67e4b85-eb1e-4081-827d-aeffd7af0e35",
@@ -9208,7 +8668,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3aff7bed-edc6-4f53-829c-0389aab92f3b",
@@ -9247,7 +8707,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "48546867-69c4-4e9a-8319-87537ed7cfd5",
@@ -9289,7 +8749,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1ffa32c8-2e0f-4ec3-8494-719dcd7223dc",
@@ -9330,7 +8790,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c465ab64-324a-47ef-882e-77dde472ed11",
@@ -9371,7 +8831,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ba1478c2-a2bd-47c9-803b-1400326ba340",
@@ -9416,7 +8876,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "05cda540-5c79-444a-83a2-a80d03f56f86",
@@ -9458,7 +8918,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4c64a319-a512-4ae3-8bb5-a39c575e26b5",
@@ -9499,7 +8959,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8bfd4b26-0cbd-4648-8752-261b28641949",
@@ -9540,7 +9000,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e75e5826-beb1-4c3c-8524-a906fb493589",
@@ -9581,7 +9041,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "aa6d5f13-c3f7-41d2-8157-421dc0e3a52e",
@@ -9620,7 +9080,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1c939a70-17d9-405e-8208-fd2b67fa4e5c",
@@ -9640,19 +9100,17 @@
     "ppo_possible": true,
     "hiring_signal": "pre-placement offer",
     "themes": [
-      "Technical Skills",
-      "Teamwork and Collaboration",
-      "Creativity",
-      "Problem Solving",
-      "Project Management",
       "Artificial Intelligence (AI)",
       "Backend development",
-      "JavaScript"
+      "JavaScript",
+      "API Development (REST)",
+      "Program Evaluation",
+      "React.js"
     ],
     "students": true,
     "global": true,
     "organiser": "HackWithPune",
-    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b09e2fd512b5_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/6b0c6ac097970_organisation_image-JcGNqAEiOK129458445ftoZRgjThz.png",
     "registration_link": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
     "linkedin_post_link": null,
     "github_link": null,
@@ -9664,7 +9122,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1311ec60-dc43-44ff-8f42-fec010bbc15d",
@@ -9707,7 +9165,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a0e0852d-f377-4974-8995-63cb1ba4f146",
@@ -9748,7 +9206,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ed509e4a-f796-487a-82a4-6cc1ad7abb07",
@@ -9783,7 +9241,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3aa28e9f-9f48-45e2-85ad-772d5ed2a026",
@@ -9824,7 +9282,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e2568a3a-c975-4877-8cd0-841eb73fd83d",
@@ -9859,7 +9317,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e13985d5-b749-4c2e-83b6-334342a86032",
@@ -9894,7 +9352,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "431c1daa-7bfc-4828-83cd-f8b44ceb0806",
@@ -9915,10 +9373,10 @@
     "hiring_signal": "pre-placement offer",
     "themes": [
       "UI/UX Design",
-      "User Experience (UX) Design",
-      "User Interface (UI) Design",
-      "Visual Design Principles",
-      "JavaScript"
+      "JavaScript",
+      "Creative Thinking",
+      "CSS",
+      "HTML"
     ],
     "students": null,
     "global": null,
@@ -9935,7 +9393,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "40318417-fc12-4e48-8bc3-c6fdc76dd7ce",
@@ -9976,7 +9434,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "791af478-cf0b-4f48-85f8-88ba74f398bb",
@@ -10017,7 +9475,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c0f1cec2-d229-4f3d-81ae-83c10cf88d03",
@@ -10030,10 +9488,10 @@
     "location": "Kanpur, India",
     "city": "Kanpur",
     "country": "India",
-    "prize_pool": "₹40,000",
-    "prize_amount": 40000,
+    "prize_pool": "₹4,15,000",
+    "prize_amount": 415000,
     "prize_currency": "INR",
-    "prize_usd": 480,
+    "prize_usd": 4980,
     "ppo_possible": true,
     "hiring_signal": "pre-placement offer",
     "themes": [
@@ -10061,7 +9519,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b2818f2b-ee07-465e-8e8b-e725b0ce9186",
@@ -10102,7 +9560,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c8d4e176-db70-416d-8e62-7b1fa34f4204",
@@ -10143,7 +9601,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4c67661e-e257-4ce0-8c42-bde4f3163eb2",
@@ -10185,7 +9643,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bc61725b-f5f2-45cb-8b51-eb68d5fca94e",
@@ -10225,7 +9683,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c768d413-9c4f-4283-814b-31855b2692b8",
@@ -10264,7 +9722,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c4ee2132-1a54-47c5-8f6e-93350bcec223",
@@ -10305,7 +9763,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a852d579-064b-4971-86f5-e71811affead",
@@ -10346,7 +9804,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "546eec44-3bcb-409d-89e1-95b3f30f23cb",
@@ -10387,7 +9845,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "16e8b0ee-d6df-4df0-8e54-686d51fe4c7d",
@@ -10428,7 +9886,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6589d7c3-c0f5-47f5-8334-d133efce0db9",
@@ -10469,7 +9927,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b732e13a-baeb-422f-8056-2583adb7972c",
@@ -10510,7 +9968,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a0a13798-228e-4f36-8db0-d532d67746df",
@@ -10551,7 +10009,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fdabd886-b191-4033-81d4-45083a53c007",
@@ -10592,7 +10050,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9a447030-a06c-46cf-8310-f6ea153b7c43",
@@ -10633,7 +10091,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0f530b37-ebcb-4630-8d63-f3cfead48679",
@@ -10674,7 +10132,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6234132a-269a-44ab-8356-ebe7ad8f9083",
@@ -10715,7 +10173,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "69bb6021-fb4d-411f-846c-55466db66fc7",
@@ -10756,7 +10214,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c52327d9-f0eb-47e0-82d1-df488fd6520b",
@@ -10797,7 +10255,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c7ee8d83-ff12-4cbe-8f0c-6b27a3f97714",
@@ -10838,7 +10296,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5b57057e-f9d1-44e3-8219-5affa6b1deb3",
@@ -10879,7 +10337,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1922e538-d55f-45ba-83a1-f67678234ef0",
@@ -10923,7 +10381,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a4555afd-299f-4e84-8ee3-dc40284bbf65",
@@ -10964,7 +10422,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c84c6c01-aaca-4abd-8d48-b334d254c9df",
@@ -11005,7 +10463,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "894aacb4-5131-432f-8394-e684110a4024",
@@ -11046,7 +10504,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2b6356f5-6416-41a5-827c-b321c59bc1d3",
@@ -11081,7 +10539,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "da0a6614-9778-47d2-812c-0afdac3edf1f",
@@ -11116,7 +10574,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0e2b1a9c-a93a-4dea-8977-aa8f4d415d3e",
@@ -11160,7 +10618,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ee1c2263-d692-4624-85be-bc12ad35095b",
@@ -11204,7 +10662,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ad2baa3b-6e6f-4b8b-869c-cc8f7596c345",
@@ -11248,7 +10706,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a291c8c1-dce7-453d-8ae1-6c0a42938dd3",
@@ -11292,7 +10750,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ab143013-59e8-462e-85f2-bdc70e08dcab",
@@ -11336,7 +10794,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "75eb0e04-e8b0-41d3-86c9-6d3fab5640c7",
@@ -11380,14 +10838,14 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
-    "id": "85d6b4ed-dbbd-4ecc-828d-491792af5774",
-    "title": "HACK2027",
-    "description": "Innovate. Build. Disrupt. 24 Hours at SIMATS.",
-    "start_date": "2027-02-18T04:30:00.000Z",
-    "end_date": "2027-02-19T04:30:00.000Z",
+    "id": "82d1a389-2ce9-4f8b-8b35-ca89d666c000",
+    "title": "NOC Zero: Learn. Build. Fix.",
+    "description": "By IITM on Unstop.",
+    "start_date": "2026-11-28T18:30:00.000Z",
+    "end_date": "2027-01-04T12:31:00.000Z",
     "deadline": "2026-12-31T18:30:00.000Z",
     "mode": "in-person",
     "location": "Chennai, India",
@@ -11399,23 +10857,68 @@
     "prize_usd": null,
     "ppo_possible": false,
     "hiring_signal": null,
-    "themes": [],
+    "themes": [
+      "Network Troubleshooting",
+      "Packet Analysis (Wireshark)",
+      "Network Monitoring Tools",
+      "Root Cause Analysis (RCA)",
+      "Python Scripting"
+    ],
     "students": null,
     "global": null,
-    "organiser": null,
-    "image": "https://assets.devfolio.co/hackathons/cd4f5f7185d34287a43a12910978e19d/assets/logo/919.jpeg",
-    "registration_link": "https://hack2027.devfolio.co",
+    "organiser": "IITM ",
+    "image": "https://d8it4huxumps7.cloudfront.net/uploads/images/150x150/uploadedManual-6b0c5966867b6_screenshot_from_2026-11-29_22-26-31.png",
+    "registration_link": "https://unstop.com/hackathons/noc-zero-learn-build-fix-iitm-1834785",
     "linkedin_post_link": null,
     "github_link": null,
-    "status": "upcoming",
-    "source": "Devfolio",
+    "status": "open",
+    "source": "Unstop",
     "sources": [
-      "Devfolio"
+      "Unstop"
     ],
     "approved": true,
     "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "67ccdba2-d3f8-4ebb-8eae-27723c4f0913",
+    "title": "Global Open source competition (Elite Coders Winter of Code)",
+    "description": "Hosted by elite coders on Devpost.",
+    "start_date": "2026-11-29T12:00:00.000Z",
+    "end_date": "2026-12-31T23:59:00.000Z",
+    "deadline": "2026-12-31T23:59:00.000Z",
+    "mode": "online",
+    "location": "Online",
+    "city": null,
+    "country": null,
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": "USD",
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Beginner Friendly",
+      "Low/No Code",
+      "Open Ended"
+    ],
+    "students": null,
+    "global": true,
+    "organiser": "elite coders",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/031/238/datas/medium_square.png",
+    "registration_link": "https://ecwoc.devpost.com/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "open",
+    "source": "Devpost",
+    "sources": [
+      "Devpost"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0bb468ad-5079-4c83-84c0-93d43c7f63aa",
@@ -11454,7 +10957,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5f46d767-48c7-4a69-8dd5-84012a3eba8f",
@@ -11493,7 +10996,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6c870650-4176-4c77-89d1-0afd9f1af2c2",
@@ -11532,7 +11035,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5a7d628f-9c3e-4c54-8aa3-194a0557bf40",
@@ -11567,7 +11070,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "aa01176f-18db-4103-8af1-4bb0cd3cb1d5",
@@ -11608,7 +11111,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "163666a4-b170-4ed2-890c-c76848cbd034",
@@ -11643,7 +11146,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "efb506ff-8080-49d5-8bf4-5199f2e5c602",
@@ -11684,7 +11187,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5fc11ac7-907d-4f24-84fe-e695f6cd29ae",
@@ -11723,7 +11226,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "88615d12-53e4-41e8-8030-dcb37b133ddc",
@@ -11766,7 +11269,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6430ee23-35f2-4468-803b-5d6a2a18febd",
@@ -11810,7 +11313,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "55efa7d3-850d-493d-80c4-f4eb16780917",
@@ -11848,7 +11351,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "953f8fc2-ff12-40ed-85e2-c02a21d59cda",
@@ -11885,7 +11388,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c9920eea-227b-41ea-8c17-0aaf4fbc47a1",
@@ -11920,7 +11423,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "67ff775d-bdf9-4cbe-8e96-e618b3eae4f5",
@@ -11955,7 +11458,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6ee1b86a-3c82-4721-80bf-3e2334e6d355",
@@ -11995,7 +11498,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "14a8659f-e4a8-4aa0-810b-9179c6649448",
@@ -12036,7 +11539,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1cfa6071-55a6-4f9b-850e-3d85b9dde5b8",
@@ -12077,7 +11580,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6d975aec-fe2b-4f04-8c6f-03e020e72d30",
@@ -12112,7 +11615,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "dad0f9af-e965-4f87-8003-62dbe4121ea4",
@@ -12151,7 +11654,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4faad35f-98cc-4d1b-8728-c18f3b28da54",
@@ -12190,7 +11693,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9f71878b-a136-4d07-83c2-994c71c4d9a9",
@@ -12229,7 +11732,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "77a568db-e775-4f9d-8a56-2aa985986180",
@@ -12264,7 +11767,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0f7a420d-8799-4d32-82df-dda35d9afdcc",
@@ -12303,7 +11806,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bb69688c-9769-4933-83f2-478d55093c6e",
@@ -12338,7 +11841,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3f556e53-fedb-4397-8675-3a420644c494",
@@ -12373,7 +11876,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f9e36c0b-3295-4430-865d-e49aa0cb1c3b",
@@ -12412,7 +11915,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fd13ba5d-e46a-405a-8433-235549120dca",
@@ -12447,7 +11950,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9a5b96a9-9621-453a-84bd-f59ce9a88b9d",
@@ -12482,7 +11985,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ab06e463-7897-428c-8a42-5378b0a9137a",
@@ -12527,7 +12030,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ad0b90ff-c1ff-4b9c-8a39-e0bf74290cde",
@@ -12562,7 +12065,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4f77975b-4cc9-49ce-861a-44b96a051cac",
@@ -12597,77 +12100,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "eb68e0ce-9513-48ce-8bcc-4ebf33920241",
-    "title": "CODERAVE 2.0",
-    "description": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon.",
-    "start_date": "2027-02-13T11:30:00.000Z",
-    "end_date": "2027-02-14T11:30:00.000Z",
-    "deadline": "2027-01-15T18:29:00.000Z",
-    "mode": "in-person",
-    "location": "Location not listed",
-    "city": null,
-    "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": null,
-    "image": "https://assets.devfolio.co/hackathons/c3799771d6044d5dab5b1166ed242bc7/assets/logo/330.png",
-    "registration_link": "https://coderave-2.devfolio.co",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Devfolio",
-    "sources": [
-      "Devfolio"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "e92f5232-764a-4235-86bd-33ca180ea66b",
-    "title": "DevNexus Vidisha",
-    "description": "Connecting developers and innovation",
-    "start_date": "2027-01-24T04:30:00.000Z",
-    "end_date": "2027-01-24T11:30:00.000Z",
-    "deadline": "2027-01-15T18:29:00.000Z",
-    "mode": "in-person",
-    "location": "Vidisha, India",
-    "city": "Vidisha",
-    "country": "India",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": null,
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [],
-    "students": null,
-    "global": null,
-    "organiser": null,
-    "image": "https://assets.devfolio.co/hackathons/dbea472849f54f6dba58d9495e94e8be/assets/logo/298.jpeg",
-    "registration_link": "https://devnexus-3.devfolio.co",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Devfolio",
-    "sources": [
-      "Devfolio"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "be00ce39-d6c7-4304-8457-36ac321961aa",
@@ -12702,7 +12135,77 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-26T08:47:34.750Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "eb68e0ce-9513-48ce-8bcc-4ebf33920241",
+    "title": "CODERAVE 2.0",
+    "description": "CODE • COLLABORATE • INNOVATE - The SLIET Annual Hackathon.",
+    "start_date": "2027-02-13T11:30:00.000Z",
+    "end_date": "2027-02-14T11:30:00.000Z",
+    "deadline": "2027-01-15T18:29:00.000Z",
+    "mode": "in-person",
+    "location": "Location not listed",
+    "city": null,
+    "country": null,
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": null,
+    "image": "https://assets.devfolio.co/hackathons/c3799771d6044d5dab5b1166ed242bc7/assets/logo/330.png",
+    "registration_link": "https://coderave-2.devfolio.co",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Devfolio",
+    "sources": [
+      "Devfolio"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "e92f5232-764a-4235-86bd-33ca180ea66b",
+    "title": "DevNexus Vidisha",
+    "description": "Connecting developers and innovation",
+    "start_date": "2027-01-24T04:30:00.000Z",
+    "end_date": "2027-01-24T11:30:00.000Z",
+    "deadline": "2027-01-15T18:29:00.000Z",
+    "mode": "in-person",
+    "location": "Vidisha, India",
+    "city": "Vidisha",
+    "country": "India",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": null,
+    "image": "https://assets.devfolio.co/hackathons/dbea472849f54f6dba58d9495e94e8be/assets/logo/298.jpeg",
+    "registration_link": "https://devnexus-3.devfolio.co",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Devfolio",
+    "sources": [
+      "Devfolio"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bb053d7f-2c4a-4a59-8d5c-33230921360c",
@@ -12743,7 +12246,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f4f6fd99-497d-4d4b-8dce-ba742f4c3c45",
@@ -12778,7 +12281,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9baa4a34-3410-4ed0-8130-f28f4c84cd21",
@@ -12817,7 +12320,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "82282285-6c92-4fce-8e1d-011641dc0c51",
@@ -12844,7 +12347,7 @@
     "students": null,
     "global": true,
     "organiser": "Steel City Codes",
-    "image": "https://assets.devpost.com/assets/defaults/thumbnail-placeholder-8c916ef4da99a222ce6ece077c71c7e282f071f830747b2abb5718018cbfa699.gif",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/037/439/datas/medium_square.png",
     "registration_link": "https://scc-healthcare-hackathon.devpost.com/",
     "linkedin_post_link": null,
     "github_link": null,
@@ -12856,7 +12359,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e6d05180-ffae-4d1a-83aa-59e786964b54",
@@ -12891,7 +12394,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e4a818ca-16a2-4165-8f84-a75658929146",
@@ -12926,7 +12429,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9b7bd4d2-22a9-42cb-8331-c455f409a10d",
@@ -12963,7 +12466,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "38c72966-9b84-4830-86d7-0fc8190e691e",
@@ -13000,7 +12503,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "208ab851-9040-43e9-8006-d27fa926980b",
@@ -13039,7 +12542,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0f46843c-d813-476c-8f0e-2b9531d2a234",
@@ -13079,7 +12582,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "94297959-05a2-4f0e-83af-0a54ae044504",
@@ -13114,7 +12617,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "16e27052-c000-4627-8d15-9b33e400d39e",
@@ -13153,15 +12656,50 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "85d6b4ed-dbbd-4ecc-828d-491792af5774",
+    "title": "HACK2027",
+    "description": "Innovate. Build. Disrupt. 24 Hours at SIMATS.",
+    "start_date": "2027-02-18T04:30:00.000Z",
+    "end_date": "2027-02-19T04:30:00.000Z",
+    "deadline": "2027-01-19T18:30:00.000Z",
+    "mode": "in-person",
+    "location": "Chennai, India",
+    "city": "Chennai",
+    "country": "India",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": null,
+    "global": null,
+    "organiser": null,
+    "image": "https://assets.devfolio.co/hackathons/cd4f5f7185d34287a43a12910978e19d/assets/logo/919.jpeg",
+    "registration_link": "https://hack2027.devfolio.co",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Devfolio",
+    "sources": [
+      "Devfolio"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "35a5b583-6527-4463-829c-ecd4278f6af2",
     "title": "Hack 2027",
     "description": "By Saveetha University on Unstop.",
     "start_date": "2026-11-22T11:45:00.000Z",
-    "end_date": "2027-01-19T19:05:29.000Z",
-    "deadline": "2027-01-19T18:30:00.000Z",
+    "end_date": "2027-01-20T14:30:51.000Z",
+    "deadline": "2027-01-20T14:30:51.000Z",
     "mode": "in-person",
     "location": "Chennai, India",
     "city": "Chennai",
@@ -13194,7 +12732,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "403fd8a3-e668-4c80-8798-6402abc401fe",
@@ -13232,7 +12770,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "751725f5-0c97-499c-89a3-f7f8fcd3b2f3",
@@ -13273,7 +12811,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e9ca2a8f-195c-4178-8316-c28cc5d34e28",
@@ -13313,7 +12851,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "7512b4b4-69fb-4301-8579-77133818ccb5",
@@ -13352,7 +12890,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f8bb3d3d-5854-4ab4-8567-3e45029673d2",
@@ -13387,7 +12925,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "008c20ce-8190-4256-8daa-f70b71bc0992",
@@ -13425,7 +12963,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6da21edc-3f74-49bb-816c-41715d883304",
@@ -13460,7 +12998,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "cefcc251-ffe0-4d52-8ae9-5f2ad09330ee",
@@ -13497,7 +13035,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "7f4bd743-dc67-4887-84d3-4eb37a0706d4",
@@ -13538,7 +13076,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e2cb9f4f-5549-4483-8b2d-9ed0d3b2c533",
@@ -13580,7 +13118,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e096ee43-9481-4ac8-89d8-8d32d45d16fb",
@@ -13611,7 +13149,7 @@
     "registration_link": "https://hackrise-26.devpost.com/",
     "linkedin_post_link": null,
     "github_link": null,
-    "status": "upcoming",
+    "status": "open",
     "source": "Devpost",
     "sources": [
       "Devpost"
@@ -13619,7 +13157,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bc55c253-cd89-4a6c-8398-ffe631eafa8e",
@@ -13658,7 +13196,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "6a3f8dd3-4d6c-4541-883f-e34b8bca34ac",
@@ -13697,7 +13235,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "36e92dda-713c-446e-887d-04d13283cd8b",
@@ -13736,7 +13274,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e19024fc-725e-4acd-80de-d614e948dfd1",
@@ -13775,7 +13313,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "75cd1884-cc70-410d-852b-6e641164c510",
@@ -13814,7 +13352,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "ff54121a-b021-4c63-86a1-586550a1b347",
@@ -13853,7 +13391,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f3bf46db-fa1e-4ad2-846a-e279a0cc4054",
@@ -13888,7 +13426,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "43cbbe70-fbcf-4ac0-8eeb-b7a40eccb607",
@@ -13925,7 +13463,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3af3bb93-26c0-4703-89dc-d46621d87de3",
@@ -13960,7 +13498,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fb392a61-d064-4772-8dfd-3f803d45b570",
@@ -13995,7 +13533,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "74ca480c-149d-426c-8c16-a6a4499fbb62",
@@ -14033,7 +13571,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "cc943940-09d9-4564-81bb-04cd1e6aac18",
@@ -14072,7 +13610,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2de22b27-c275-4c21-83e0-c3e29d6675dd",
@@ -14109,7 +13647,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "7b2aa0ed-8c91-43d6-888e-785ba55f1ac0",
@@ -14144,7 +13682,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "07982e99-b110-4cbe-80dc-26c850adb30c",
@@ -14185,7 +13723,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "28f7f83f-580f-4c31-8133-3615756abd59",
@@ -14220,7 +13758,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fdf1577d-896b-418f-8ec1-536ba824405a",
@@ -14259,7 +13797,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "38a932a7-273d-4d50-88a2-ce30ecfe0fff",
@@ -14272,10 +13810,10 @@
     "location": "Online",
     "city": null,
     "country": null,
-    "prize_pool": "Not listed",
-    "prize_amount": null,
+    "prize_pool": "$2,000",
+    "prize_amount": 2000,
     "prize_currency": "USD",
-    "prize_usd": null,
+    "prize_usd": 2000,
     "ppo_possible": false,
     "hiring_signal": null,
     "themes": [
@@ -14298,7 +13836,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8b945c8c-74ee-48b4-8b57-0cb1928ded07",
@@ -14337,7 +13875,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "03ae7fb4-57ba-4838-8b0e-c3d2a18602c3",
@@ -14372,7 +13910,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e8795981-7b72-4cf4-8bbd-8ab624d72dd2",
@@ -14407,7 +13945,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-28T08:19:44.013Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e2d60fb8-ee15-47fb-8582-01769ae3ea4d",
@@ -14446,7 +13984,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "42871b4a-1394-465c-844e-ce77e1d9c769",
@@ -14484,7 +14022,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0dd9af57-7900-466f-89bf-d8d5b4b65ff1",
@@ -14523,7 +14061,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9462c4d9-938f-46d0-895a-222360557aed",
@@ -14558,7 +14096,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "64323a50-5849-4e29-88e0-eecf7bedac5d",
@@ -14593,7 +14131,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "50a2ee96-59a0-4a2e-8026-a60e3a0f95bf",
+    "title": "SF Hacks",
+    "description": "MLH member event in San Francisco, CA.",
+    "start_date": "2027-02-19T17:00:00.000Z",
+    "end_date": "2027-02-21T21:00:00.000Z",
+    "deadline": "2027-02-19T17:00:00.000Z",
+    "mode": "in-person",
+    "location": "San Francisco, United States",
+    "city": "San Francisco",
+    "country": "United States",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": true,
+    "global": null,
+    "organiser": null,
+    "image": "https://mlhusercontent.com/logos/events/019f1451-0d1c-7a27-c23f-dbab9b36850f/sf-hacks-8c_a84e7a9fce5d_small.png",
+    "registration_link": "https://sfhacks.io",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "MLH",
+    "sources": [
+      "MLH"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "443dd655-91ba-453e-8a9d-f1706f12b623",
@@ -14628,7 +14201,42 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-25T09:00:14.369Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "1b818804-4924-4981-89d5-07a1350426d6",
+    "title": "CUhackit",
+    "description": "MLH member event in Clemson, SC.",
+    "start_date": "2027-02-20T15:00:00.000Z",
+    "end_date": "2027-02-21T23:59:59.000Z",
+    "deadline": "2027-02-20T15:00:00.000Z",
+    "mode": "in-person",
+    "location": "Clemson, United States",
+    "city": "Clemson",
+    "country": "United States",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": null,
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [],
+    "students": true,
+    "global": null,
+    "organiser": null,
+    "image": "https://mlhusercontent.com/logos/events/019eb815-31d3-1e58-fe59-b67e9e333cb9/cuhackit-ba_872cd86357e2_small.png",
+    "registration_link": "https://cuhack.it/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "MLH",
+    "sources": [
+      "MLH"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e308e630-0f28-492a-89b4-5c14dcc71efa",
@@ -14663,7 +14271,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-27T08:58:23.416Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8ec410fe-6493-4ef9-831a-f585753269c7",
@@ -14702,46 +14310,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
-  },
-  {
-    "id": "7d516012-2d47-496c-898b-2c922cf3b2b9",
-    "title": "Ticket to Hack 2027 @ UVA",
-    "description": "Hosted by university of virginia on Devpost.",
-    "start_date": "2027-02-20T12:00:00.000Z",
-    "end_date": "2027-02-21T23:59:00.000Z",
-    "deadline": "2027-02-21T23:59:00.000Z",
-    "mode": "in-person",
-    "location": "Rice Hall, Rice Hall",
-    "city": "Rice Hall",
-    "country": "Rice Hall",
-    "prize_pool": "Not listed",
-    "prize_amount": null,
-    "prize_currency": "USD",
-    "prize_usd": null,
-    "ppo_possible": false,
-    "hiring_signal": null,
-    "themes": [
-      "Beginner Friendly",
-      "Music/Art",
-      "Productivity"
-    ],
-    "students": null,
-    "global": null,
-    "organiser": "university of virginia",
-    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/625/288/datas/medium_square.png",
-    "registration_link": "https://ticket-to-hack.devpost.com/",
-    "linkedin_post_link": null,
-    "github_link": null,
-    "status": "upcoming",
-    "source": "Devpost",
-    "sources": [
-      "Devpost"
-    ],
-    "approved": true,
-    "reported": false,
-    "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "8bed5069-435a-4177-8156-668bca020d2c",
@@ -14780,7 +14349,46 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "7d516012-2d47-496c-898b-2c922cf3b2b9",
+    "title": "Ticket to Hack 2027 @ UVA",
+    "description": "Hosted by university of virginia on Devpost.",
+    "start_date": "2027-02-20T12:00:00.000Z",
+    "end_date": "2027-02-21T23:59:00.000Z",
+    "deadline": "2027-02-21T23:59:00.000Z",
+    "mode": "in-person",
+    "location": "Rice Hall, Rice Hall",
+    "city": "Rice Hall",
+    "country": "Rice Hall",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": "USD",
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Beginner Friendly",
+      "Music/Art",
+      "Productivity"
+    ],
+    "students": null,
+    "global": null,
+    "organiser": "university of virginia",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/005/625/288/datas/medium_square.png",
+    "registration_link": "https://ticket-to-hack.devpost.com/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Devpost",
+    "sources": [
+      "Devpost"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-23T16:14:00.715Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d70dc0e6-e057-42b6-87df-f5998439ac50",
@@ -14818,7 +14426,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c2476c76-f4e1-4862-8243-f30370aeaaca",
@@ -14857,7 +14465,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f1abf85b-a1ab-4be9-8236-eee678130c0b",
@@ -14895,7 +14503,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "5c31b203-7fee-4450-8365-02561c8783e9",
@@ -14934,7 +14542,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "793732a7-cd0e-4c99-8f62-a4ec176d2b90",
@@ -14969,7 +14577,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-29T07:51:31.377Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "bd706c14-7524-48d2-8266-5e680013c7eb",
@@ -15004,7 +14612,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "64b57fde-3d57-4d49-8e3c-bc11acb5e148",
@@ -15045,7 +14653,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "0881b4fa-f9fa-40bd-8ea0-07fe027736ca",
@@ -15085,7 +14693,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9f074eca-17f9-4d50-8820-68e1600caa4a",
@@ -15126,7 +14734,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a6620b35-deaa-4ad3-8e60-17a6c5ddda98",
@@ -15167,7 +14775,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4be9f5a0-6e0c-4b9d-8bdf-6c3c88c63f47",
@@ -15208,7 +14816,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1e95e06b-998e-4ef6-897f-727ce993db28",
@@ -15249,7 +14857,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4b767ac9-cc75-459b-8ca7-e95d984d86db",
@@ -15290,7 +14898,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "356a4208-7816-40c6-8c26-454e04d54dfa",
@@ -15329,7 +14937,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b0c8c882-170b-4219-8365-e5ddc8f8317e",
@@ -15366,7 +14974,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "72caeea2-7e41-443c-8325-45813fb34dd7",
@@ -15405,7 +15013,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "032eb86f-fbca-4109-8fca-c283bb7ee9b8",
@@ -15446,7 +15054,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4b8a1d98-645d-4dd9-8969-ea3a05b9f580",
@@ -15485,7 +15093,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9d0a246f-a9d6-41fb-80e6-7e9e1d9396e1",
@@ -15524,7 +15132,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "459a0b5d-2cc2-40ea-88f1-e04e8cd83b52",
@@ -15562,7 +15170,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "c64ee473-7dad-4b79-825d-1c91b8fde4ba",
@@ -15600,7 +15208,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "a56efeb9-a12e-4b2c-834a-ea34e3a31104",
@@ -15639,7 +15247,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "547e49b2-76ab-4988-8047-a052506fbac4",
@@ -15678,7 +15286,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "80eeb1e1-5ad9-49c7-8796-53d33d5f233d",
@@ -15717,7 +15325,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "36e1ea78-d1c6-413c-8f48-1f63e3b263bb",
@@ -15756,7 +15364,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e45340a8-d203-4c30-82b9-e0bf73560383",
@@ -15791,7 +15399,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f5c889ec-7719-42f5-8ee8-f223ee437c58",
@@ -15830,7 +15438,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "1fec86fe-c63d-48a8-8d26-465ad01b38d6",
@@ -15869,7 +15477,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "9964814a-5a1a-425c-8c95-b88909859699",
@@ -15907,7 +15515,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-24T10:19:08.068Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "e480febe-f08a-4c4a-8ca1-dd055b903db6",
@@ -15946,7 +15554,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "4def0807-9b8f-4215-859e-05b66e009e0e",
@@ -15981,7 +15589,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "fec6d5ba-c9ef-4d69-84f4-09182b3f47e1",
@@ -16020,7 +15628,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d71aa55e-4c14-42ed-82e6-1ada65c70b35",
@@ -16057,7 +15665,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "458fd1c5-e76e-475a-8ea9-d87ef6c28029",
@@ -16095,7 +15703,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "69952ffc-67c9-4b91-88d7-f9fe9efbdeea",
@@ -16130,7 +15738,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "d91f2175-ec82-41e8-8ea5-7842d03c4ffa",
@@ -16169,7 +15777,46 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
+  },
+  {
+    "id": "ac925c67-0f46-4442-896e-c1d85fb03306",
+    "title": "Build305",
+    "description": "Hosted by Build305 on Devpost.",
+    "start_date": "2027-04-10T12:00:00.000Z",
+    "end_date": "2027-04-11T23:59:00.000Z",
+    "deadline": "2027-04-11T23:59:00.000Z",
+    "mode": "in-person",
+    "location": "Venue TBA - Miami, FL",
+    "city": "Venue TBA - Miami",
+    "country": "FL",
+    "prize_pool": "Not listed",
+    "prize_amount": null,
+    "prize_currency": "USD",
+    "prize_usd": null,
+    "ppo_possible": false,
+    "hiring_signal": null,
+    "themes": [
+      "Beginner Friendly",
+      "IoT",
+      "Open Ended"
+    ],
+    "students": null,
+    "global": null,
+    "organiser": "Build305",
+    "image": "https://d112y698adiu2z.cloudfront.net/photos/production/challenge_thumbnails/006/035/510/datas/medium_square.png",
+    "registration_link": "https://build305.devpost.com/",
+    "linkedin_post_link": null,
+    "github_link": null,
+    "status": "upcoming",
+    "source": "Devpost",
+    "sources": [
+      "Devpost"
+    ],
+    "approved": true,
+    "reported": false,
+    "created_at": "2026-11-30T08:53:45.610Z",
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "3eebcb88-14a9-41d4-8e75-7813f152e0ab",
@@ -16208,7 +15855,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "051ee878-e9ad-4fc6-8cb4-5537bb4e76c4",
@@ -16247,7 +15894,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "b5a9f602-9c8f-455a-8426-d96c0172c066",
@@ -16286,7 +15933,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "02fb662d-41d6-4247-8a61-ba52563d3716",
@@ -16325,7 +15972,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "f438b440-0350-4f18-880c-3db2d7c03b62",
@@ -16369,7 +16016,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "2f2cf7b8-64c9-4146-8134-f3ad6fba4980",
@@ -16408,7 +16055,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "139bfc14-02da-43f6-8b3b-56f76736b24c",
@@ -16447,7 +16094,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "833640a6-c283-4236-8029-1f22e6a2803c",
@@ -16486,7 +16133,7 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   },
   {
     "id": "badded5f-55d6-409b-89ef-17af03a40fad",
@@ -16525,6 +16172,6 @@
     "approved": true,
     "reported": false,
     "created_at": "2026-11-23T16:14:00.715Z",
-    "updated_at": "2026-11-29T07:51:31.377Z"
+    "updated_at": "2026-11-30T08:53:45.610Z"
   }
 ]
